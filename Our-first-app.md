@@ -6,10 +6,9 @@ First you will have to create a new project using our maven/gradle archetype:
 
 This will run the hello world app.
 
+
 TODO: añadir pantallazo
 
 From this point you only have to create your own app from it.
-
-## Development flow
 
 
