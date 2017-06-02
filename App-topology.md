@@ -1,4 +1,4 @@
-A mateu-UI app is has:
+A mateu-UI app has:
 
 - public content
 - private content
