@@ -1,2 +1,3 @@
 * User manual
-    * [Overview](overview)
+    * [Overview](Overview)
+    * [Our first app](Our-first-app)
