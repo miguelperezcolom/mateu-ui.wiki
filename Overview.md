@@ -6,8 +6,6 @@ It is born as an answer to 2 needs: protect us against all these new awesome tec
 
 So, we will develop our app in a technology agnostic way and, if a new awesome UI technology or framework arises, we will just add a new port and deploy our app using this new port.
 
-It is based on a core project containing the base classes to define your user interface in a tech agnostic way and several ports to run your app using different technologies.
-
 Here some features:
 
 - it is for building bussiness applications (not for building websites. For doing that please check mateu-cms)
