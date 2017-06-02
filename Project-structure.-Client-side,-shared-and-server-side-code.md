@@ -4,6 +4,8 @@ A mateu-UI project is composed of 3 subprojects, according to the following diag
 
 http://yuml.me/edit/0a077156
 
+TODO: mejorar diagrama
+
 It is important to note that client side and server side code are not visible among them.
 
 This is so as client side code will perhaps be transpiled to javascript and as server side code will deal with server side resources as database, etc.
