@@ -2,3 +2,4 @@
     * [Overview](Overview)
     * [Our first app](Our-first-app)
     * [Development flow](Development-flow)
+    * [Project structure: client side, shared and server side code](Project-structure.-Client-side,-shared-and-server-side-code)
