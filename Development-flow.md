@@ -5,7 +5,7 @@ The usual development flow is explained here:
 http://yuml.me/edit/6ec59219
 
 
-Once you have created your project add your own menus, views, etc to the app and run / debug as many times as needed using the provided plugin.
+Once you have created your project add your own menus, views, etc to the app and run / debug as many times as needed (locally, using the javafx port) using the provided plugin.
 
     mvn mateu-ui:debug
 
