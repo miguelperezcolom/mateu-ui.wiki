@@ -1,7 +1,7 @@
 First you will have to create a new project using our maven/gradle archetype:
 
-    mvn -B archetype:generate -DarchetypeGroupId=com.vaadin -DarchetypeArtifactId=vaadin-archetype-application -DarchetypeVersion=8.0.6 -DgroupId=org.test -DartifactId=vaadin-app -Dversion=1.0-SNAPSHOT
-    cd vaadin-app
+    mvn -B archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=serverside-app-quickstart-archetype -DarchetypeVersion=1.0-SNAPSHOT -DgroupId=org.test -DartifactId=mateu-app -Dversion=1.0-SNAPSHOT
+    cd mateu-app
     mvn package mateu-ui:run
 
 This will run the hello world app.
