@@ -18,7 +18,7 @@ Not evrything that shines is gold ;)
 
 Client Side | Server side
 ----------- | -----------
-lighter | wheighter
+wheight is at the client | wheight is at the server
 more scalable | also scalable, but you need more servers
 more time to initiate the user interface, less to navigate | starts faster, but slower for every action like opening views
 several ports | tied to vaadin port
