@@ -1,0 +1,27 @@
+With mateu ui you can build client side and server side apps.
+
+## What's is the difference?
+
+Mateu-ui apps are finally deployed to web.
+
+Presently I use Vaadin to build the web version of our app, more concretely a vaadin server side web app.
+
+This allows us to create server side apps so that we can do from inside our UI code what we would do in our server side code without creating a communication layer, as all our code runs in the server.
+
+So, we can query our database, create a file, or whatever we want from our ui code. We do not need to create separate layers for client side to define the user interface and server side to interact with our server resources (like database, etc).
+
+On the other hand, client side apps do not interact with server side resources. We use mateu-ui to only define our user interface and we put our server side code in another project. To allow our client side tode to reach our server side code we create a communication layer using mateu-rpc.
+
+## Pros and cons of each option
+
+
+
+## Why should I choose the server-side mode?
+
+Because you do not want to create services to expose your server side logic.
+
+## Why should I choose the client-side mode?
+
+Because you don't want tie yourself to vaadin's port of mateu-ui, because you want to build more scalable apps by moving the ui code to the client's navigator instead of overloading your server, or to save client-server traffic. 
+
+  
