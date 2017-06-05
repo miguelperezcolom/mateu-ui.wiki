@@ -6,7 +6,7 @@ Mateu-ui apps are finally deployed to web.
 
 Presently I use Vaadin to build the web version of our app, more concretely a vaadin server side web app.
 
-This allows us to **create server side apps** so that we can do from inside our UI code what we would do in our server side code without creating a communication layer, as all our code runs in the server.
+This allows us to create **server side apps** so that we can do from inside our UI code what we would do in our server side code without creating a communication layer, as all our code runs in the server.
 
 So, we can query our database, create a file, or whatever we want from our ui code. We do not need to create separate layers for client side to define the user interface and server side to interact with our server resources (like database, etc).
 
