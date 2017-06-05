@@ -12,6 +12,8 @@ So, we can query our database, create a file, or whatever we want from our ui co
 
 On the other hand, **client side apps** do not interact with server side resources. We use mateu-ui to only define our user interface and we put our server side code in another project. To allow our client side tode to reach our server side code we create a communication layer using mateu-rpc.
 
+Client side apps will eventually be transpiled to javascript (using GWT, teavm, kotlinjs) to create awesome web user interfaces, so our client side code will have some restrictions.
+
 ## Pros and cons of each option
 
 Not evrything that shines is gold ;)
