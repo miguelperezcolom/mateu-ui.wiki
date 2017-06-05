@@ -4,6 +4,8 @@ It positions itself over the lower level frameworks and libraries, allowing us t
 
 It is born as an answer to 2 needs: protect us against all these new awesome technologies and easy our development.
 
+It also provides a set of high level classes and interfaces to easily create our app components (like CRUDs, editors, etc).
+
 So, we will develop our app in a UI technology agnostic way and, if a new awesome UI technology or framework arises, we will just add a new port and deploy our app using this new port.
 
 Here some features:
