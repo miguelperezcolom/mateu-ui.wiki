@@ -23,6 +23,7 @@ more scalable | also scalable, but you need more servers
 more time to initiate the user interface, less to navigate | starts faster, but slower for every action like opening views
 several ports / technologies when deploying | tied to vaadin port
 needs a communication tier to talk to server side code | no need to create services
+less network traffic | more network traffic 
 
 
 ## Why should I choose the server-side mode?
