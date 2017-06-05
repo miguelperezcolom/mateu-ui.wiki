@@ -11,8 +11,9 @@ This will run the hello world app.
 And this is the code which runs this simple application:
 
 ```java
-package io.mateu;
+package com.sample.helloWorld;
 
+import com.google.common.collect.Lists;
 import io.mateu.ui.core.client.app.*;
 
 import java.util.Arrays;
@@ -22,43 +23,23 @@ import java.util.List;
  * Hello world!
  *
  */
-@io.mateu.ui.core.client.app.App
-public class App extends AbstractApplication
+public class HelloWorldApp extends BaseApplication
 {
     public String getName() {
-        return "Test application";
+        return "Hello world application";
     }
 
-    public List<AbstractArea> getAreas() {
-        return Arrays.asList((AbstractArea) new AbstractArea("All") {
+    @Override
+    public List<MenuEntry> getMenu() {
+        return Lists.newArrayList(new AbstractAction("Say hello") {
             @Override
-            public List<AbstractModule> getModules() {
-                return Arrays.asList((AbstractModule) new AbstractModule() {
-                    @Override
-                    public List<MenuEntry> getMenu() {
-                        return Arrays.asList((MenuEntry) new AbstractAction("Saludar") {
-                            public void run() {
-                                MateuUI.alert("Hola!");
-                            }
-                        }
-                        , (MenuEntry) new AbstractAction("Eco") {
-                                    public void run() {
-                                        ((ServicioAsync)MateuUI.create(Servicio.class)).eco("eco eco...", 
-                                        new Callback<String>() {
-                                            @Override
-                                            public void onSuccess(String result) {
-                                                MateuUI.alert("returned " + result);
-                                            }
-                                        });
-                                    }
-                                }
-                                );
-                    }
-                });
+            public void run() {
+                MateuUI.alert("Hello!");
             }
         });
     }
 }
+
 ```
 
 From this point you only have to create your own app from it.
