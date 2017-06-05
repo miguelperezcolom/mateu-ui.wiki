@@ -8,6 +8,8 @@ Mateu-UI also provides authentication if you say you need it.
 
 Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a list of modules and each modules provides a list of menú options.
 
+Each area and module tells if it is public or private.
+
 This organization allows us to have a modular development, so we can share areas or modules among different applications. We can also extend and override areas and modules, even the whole app. Remember we are in java ;)
 
 
