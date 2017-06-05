@@ -14,6 +14,15 @@ On the other hand, client side apps do not interact with server side resources. 
 
 ## Pros and cons of each option
 
+Not evrything that shines is gold ;)
+
+Client Side | Server side
+----------- | -----------
+lighter | wheighter
+more scalable | also scalable, but you need more servers
+more time to initiate the user interface, less to navigate | starts faster, but slower for every action like opening views
+several ports | tied to vaadin port
+needs a communication tier to talk to server side code | no need to create services
 
 
 ## Why should I choose the server-side mode?
