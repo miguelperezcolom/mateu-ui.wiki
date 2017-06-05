@@ -5,3 +5,13 @@ This way you will use the existing components to create your own user interface.
 At the end, the interfaces and classes provided by mateu-ui define a kind of language that you will use to define your own app.
 
 From here I will try to explain which components are presently available inside mateu-ui framework.
+
+## Base classification of components
+
+Mateu-ui components are grouped as follows:
+
+- app components
+- views
+- fields
+- data
+
