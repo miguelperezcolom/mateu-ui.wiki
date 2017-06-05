@@ -8,6 +8,7 @@
         * [Add authentication](Add-authentication)     
         * [Add an app searcher](Add-an-app-searcher)     
         * [Our app grows: add areas and modules](Our-app-grows%3A-add-areas-and-modules)     
+        * [Taking advantage of inheritance](Taking-advantage-of-inheritance)     
     * [Development flow](Development-flow)
     * [App topology](App-topology)
     * [Data binding](Data-binding)
