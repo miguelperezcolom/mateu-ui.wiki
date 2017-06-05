@@ -5,3 +5,7 @@
     * [App topology](App-topology)
     * [Important decision: client side or server side app](Important-decision%3A-client-side-or-server-side-app)
     * [Available components](Available-components)
+        * [App components](App-components)
+        * [Views](Views)
+        * [Fields](Fields)
+        * [Data](Data)
