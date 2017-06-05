@@ -6,6 +6,7 @@
         * [Add a list view](Add-a-list-view)
         * [Add a CRUD](Add-a-CRUD)
         * [Add authentication](Add-authentication)     
+        * [Add an app searcher](Add-an-app-searcher)     
     * [Development flow](Development-flow)
     * [App topology](App-topology)
     * [Data binding](Data-binding)
