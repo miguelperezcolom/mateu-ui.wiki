@@ -7,6 +7,7 @@
         * [Add a CRUD](Add-a-CRUD)
         * [Add authentication](Add-authentication)     
         * [Add an app searcher](Add-an-app-searcher)     
+        * [Our app grows: add areas and modules](Our-app-grows%3A-add-areas-and-modules)     
     * [Development flow](Development-flow)
     * [App topology](App-topology)
     * [Data binding](Data-binding)
