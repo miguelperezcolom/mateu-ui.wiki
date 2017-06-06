@@ -3,6 +3,7 @@
     * [Our first app](Our-first-app)
         * [Add a menu option](Add-a-menu-option)
         * [Add a simple view](Add-a-simple-view)
+        * [More complex views](More-complex-views)
         * [Add a list view](Add-a-list-view)
         * [Add a CRUD](Add-a-CRUD)
         * [Add authentication](Add-authentication)     
