@@ -42,3 +42,25 @@ And then we will modify one of the menu options to open our view:
 When we choose the menu option we will see our view opened:
 
 ![My first view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox4.png?raw=true)
+
+## Add one action to our view
+
+Ok, so let's do something with the data that our user enters in that text field. For example, show the entered value in an alert.
+
+To acomplish it, we will need to add an action to our view:
+
+```java
+    @Override
+    public List<AbstractAction> createActions() {
+        return Lists.newArrayList(new AbstractAction("Which name?") {
+            @Override
+            public void run() {
+                MateuUI.alert(getForm().getData().get("name"));
+            }
+        });
+    }
+```
+
+And this is the result
+
+![Add action to our first view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox5.png?raw=true)
