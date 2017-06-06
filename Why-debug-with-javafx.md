@@ -6,7 +6,7 @@ It could even take minutes to compile our app, so I searched for solutions.
 
 The solution was to generate a javafx version of our app (from the same source code).
 
-So, we could run our application with javafx with a minimal startup time.
+So, we could run our application with javafx with a minimal startup time and deploy later to web (with long compilation times, etc).
 
 If you count how many times you restart your application during your work time you can understand it worths it.
 
