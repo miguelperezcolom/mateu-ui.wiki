@@ -9,6 +9,8 @@
         * [Add an app searcher](Add-an-app-searcher)     
         * [Our app grows: add areas and modules](Our-app-grows%3A-add-areas-and-modules)         
     * [Development flow](Development-flow)
+    * [Why debug with javafx](Why-debug-with-javafx)
+    * [Why not rely on Vaadin](Why-not-rely-on-Vaadin)
     * [App topology](App-topology)
     * [Data binding](Data-binding)
     * [Internationalization](Internationalization)
