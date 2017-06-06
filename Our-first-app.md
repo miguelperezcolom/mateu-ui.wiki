@@ -4,7 +4,7 @@ First you will have to create a new project using our maven/gradle archetype:
     cd mateu-app
     mvn mateu:run
 
-This will run the hello world app.
+This will create your project and, at the end, run the hello world app.
 
 ![Hello world running](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox1.png?raw=true)
 
