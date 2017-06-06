@@ -2,7 +2,7 @@ Mateu-UI is a framework for easily writing apps, mainly backoffice apps.
 
 It positions itself over the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
-It is born as an answer to 2 needs: protect us against all these new awesome technologies and easy our development.
+It is born as an answer to 2 needs: protect us against all these new awesome technologies and easy and speed up our development.
 
 It also provides a set of high level classes and interfaces to easily create our app components (like CRUDs, editors, etc).
 
