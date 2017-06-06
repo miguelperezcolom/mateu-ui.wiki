@@ -42,6 +42,16 @@ public class HelloWorldApp extends BaseApplication
 
 ```
 
+Also, you can run the web app version. Just run
+
+    mvn mateu:run
+
+And open your browser at http://localhost:8080
+
+![Web app version](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox2.png?raw=true)
+
+
+
 From this point you only have to create your own app from it.
 
 
