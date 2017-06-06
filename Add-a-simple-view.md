@@ -31,12 +31,12 @@ And then we will modify one of the menu options to open our view:
 
 
 ```java
-                , new AbstractAction("Open my first view") {
-                    @Override
-                    public void run() {
-                        MateuUI.openView(new MyFirstView());
-                    }
-                });
+    , new AbstractAction("Open my first view") {
+        @Override
+        public void run() {
+            MateuUI.openView(new MyFirstView());
+        }
+    });
 ````
 
 When we choose the menu option we will see our view opened:
