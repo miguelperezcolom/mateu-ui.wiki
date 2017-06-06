@@ -47,7 +47,7 @@ When we choose the menu option we will see our view opened:
 
 Ok, so let's do something with the data that our user enters in that text field. For example, show the entered value in an alert.
 
-To acomplish it, we will need to add an action to our view by overriding the createActions() method of our view:
+To accomplish it, we will need to add an action to our view by overriding the createActions() method of our view:
 
 ```java
     @Override
