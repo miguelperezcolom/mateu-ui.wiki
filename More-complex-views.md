@@ -4,4 +4,10 @@ Besides text fields we can add date, date and time, file upload, integer and dou
 
 At the end of this manual is a complete list of supported fields and components.
 
+## Semantic UI
+
+## Dynamic content
+
+## Calculated values
+
 
