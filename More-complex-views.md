@@ -24,6 +24,16 @@ By default mateu-ui will distribute correctly the view content, in a responsive 
 
 ## Semantic UI
 
+One of the main attributes of mateu-ui is being higher level than the usual UI frameworks.
+
+Mate-ui provides a set of UI components inspired in https://semantic-ui.com/
+
+Some of them are:
+
+- card
+- comment
+- ... 
+
 ## Dynamic content
 
 ## Calculated values
