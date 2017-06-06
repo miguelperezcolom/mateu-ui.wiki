@@ -41,4 +41,4 @@ And then we will modify one of the menu options to open our view:
 
 When we choose the menu option we will see our view opened:
 
-
+![My first view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox4.png?raw=true)
