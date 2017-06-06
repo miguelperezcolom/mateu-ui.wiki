@@ -14,3 +14,5 @@ If you count how many times you restart your application during your work time y
 It's true that by using Vaadin we could also avoid transpiling our code to javascript and so we get faster startup times but, anyway, I always liked to avoid depending on any particular technology.
 
 Technology independence is one of the principles of this framework, and I think it is something we should keep as far as possible.
+
+I justify this point in the following chapter. 
