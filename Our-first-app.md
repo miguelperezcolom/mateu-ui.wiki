@@ -44,7 +44,7 @@ public class HelloWorldApp extends BaseApplication
 
 Also, you can run the web app version. Just run
 
-    mvn mateu:run
+    mvn jetty:run
 
 And open your browser at http://localhost:8080
 
