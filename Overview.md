@@ -24,4 +24,6 @@ It aims to reach several goals:
 - hide client-server communication implementation
 - limit developer freedom (yes, I know it does not sound nice, but it is very important) by forcing good practices
 
+As a summary, I would say that I get a lot of good things from other awesome frameworks and I put them together in the same place.
+
 I hope you like it ;)
