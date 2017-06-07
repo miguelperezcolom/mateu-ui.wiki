@@ -72,6 +72,14 @@
   - content (detail, icon, image, link)
   - variations (circular, basic, colored, size)
   - groups (size, colored, tag, circular)
+- list
+  - types
+  - bulleted
+  - ordered
+  - link
+  - content (item, icon, image, link, header, description)
+  - variations (horizontal , inverted, selection, animated, relaxed, divided, called, size)
+  - content variations (vertically aligned, floated)
 
 
 
