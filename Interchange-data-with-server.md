@@ -46,6 +46,8 @@ public interface MyFirstService {
 }
 ```
 
+> path automático, sobreescribible utilizando los atributos de la anotación @Service si queremos atacar una url concreta
+
 Remember this interface must be accesible from both the client side and the server side code. I usually create a client, a shared and a server module. The I add the shared module as a dependency for both the client and the server modules.
 
 To create the server side implementation you only need to create a java class that implements your service interface.
