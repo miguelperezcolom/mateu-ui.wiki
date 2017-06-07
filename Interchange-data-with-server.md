@@ -88,6 +88,8 @@ Please note that you must consume the web service in an asynchronous way. This i
 
 > considerar cliente síncrono
 
+> considerar auto discovery vs package and classes names convention
+
 The good point is that mateu-ui will create the asynchronous client for us, so we only need to use it.
 
 
