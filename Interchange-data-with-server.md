@@ -73,6 +73,12 @@ This class would be placed in the server module.
 To consume this service from your client side code you would follow this pattern:
 
 ```java
+    ((MyFirstServiceAsync)MateuUI.create(MyFirstService.class)).echo("Eco eco!", new Callback<String>() {
+        @Override
+        public void onSuccess(String result) {
+            MateuUI.alert("Server returned " + result);
+        }
+    });
 ```
 
 Please note that you must consume the web service in an asynchronous way. This is so as this code will be transpiled to javascript and will run in a browser, so it is better to .
