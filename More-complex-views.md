@@ -54,6 +54,14 @@ Here you have and example:
 
 ## Calculated values
 
+In your views you will surely also need to show calculated values. E.g. values that depend on some attributes of your data.
+
+To accomplish this we will again attach listeners to our data attributes to update those calculated values when the source values change.
+
+Here you have an example:
+
+```java
+````
 
 
 
