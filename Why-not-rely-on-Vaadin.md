@@ -6,7 +6,7 @@ It is definitely a wonderful framework and I enjoy it very much.
 
 Anyway my experience says that it is not a good idea to rely on a concrete technology, specially when talking about user interface where a new awesome technology arises so often.
 
-For instance, mateu-ui relies on Vaadin for deploying to web but, if next year we discover a new awesome framework that works better than Vaadin, we will just need to add a new port to the mateu-ui framework and all of our already built apps will automatically benefit of this new technology.
+For instance, mateu-ui relies on Vaadin for deploying to web and it works great but, if next year we discover a new awesome framework that works better than Vaadin, we will just need to add a new port to the mateu-ui framework and all of our already built apps will automatically benefit of this new technology.
 
 We will have protected our investment, and that's a good point.
 
