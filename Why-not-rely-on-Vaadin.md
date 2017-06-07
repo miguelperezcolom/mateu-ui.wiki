@@ -8,7 +8,7 @@ Anyway my experience says that it is not a good idea to rely on a concrete techn
 
 For instance, mateu-ui relies on Vaadin for deploying to web but, if next year we discover a new awesome framework that works better than Vaadin, we will just need to add a new port to the mateu-ui framework and all of our already built apps will automatically benefit of this new technology.
 
-We will have protected our investment. That's a good point.
+We will have protected our investment, and that's a good point.
 
 
 So, in order to protect yourself against tech trends and in order to set up good practices in your development I believe it is absolutely convenient to create a middleware layer to abstract the UI code.
