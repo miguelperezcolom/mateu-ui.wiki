@@ -86,6 +86,8 @@ To consume this service from your client side code you would follow this pattern
 
 Please note that you must consume the web service in an asynchronous way. This is so as this code will be transpiled to javascript and will run in a browser, so it is better to .
 
+> añadir método T MateuUI.getInstance(T) para instanciar el cliente asíncrono
+
 > considerar cliente síncrono
 
 > considerar auto discovery vs package and classes names convention
