@@ -1,4 +1,4 @@
-Well, there are 2 ways of building your mateu-ui app
+There are 2 ways of building your mateu-ui app
 
 - server side app
 - client side app
