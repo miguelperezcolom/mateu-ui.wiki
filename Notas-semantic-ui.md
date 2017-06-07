@@ -80,6 +80,32 @@
   - content (item, icon, image, link, header, description)
   - variations (horizontal , inverted, selection, animated, relaxed, divided, called, size)
   - content variations (vertically aligned, floated)
+- loader
+  - states (indeterminate, active, disabled)
+  - variations (inline, inline center, size, inverted)
+- rail
+  - internal
+  - dividing
+  - variations (attached, close, size)
+- reveal
+  - fade
+  - move
+  - rotate
+  - content (visible, hidden)
+  - states (active, disabled)
+  - variations (instant)
+- segment
+  - types (segment, raised, stacked, piled, vertical segment)
+  - groups (segments, nested segments, horizontal segments, raised segments, stacked segments, piled segments)
+  - states (disabled, loading)
+  - variations (inverted, attached, padded, compact, colored, emphasis, circular, clearing, floated, text alignment, basic)
+- step
+  - groups (seps, ordered, vertical)
+  - content (description, icon, link)
+  - states (active, completed, disabled)
+  - variations (stackable, fluid, attached, evenly divided, size)
+
+# collections
 
 
 
