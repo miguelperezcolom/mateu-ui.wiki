@@ -106,7 +106,18 @@
   - variations (stackable, fluid, attached, evenly divided, size)
 
 # collections
+- breadcrumb
+  - content (divider, section, link)
+  - states (active)
+  - variations (size)
+- form
+  - content (field, fields, text area, checkbox, radio checkbox, dropdown, multiple select, html select, message)
+  - states (loading, success, error, warning, field error, disabled field, read-only field)
+  - form variations (size, equal width, inverted)
+  - field variations (inline, width, required)
+  - group variations (evenly divided, grouped fields, equal width, inline)
 
+ 
 
 
 
