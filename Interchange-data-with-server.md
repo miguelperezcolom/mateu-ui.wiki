@@ -51,18 +51,19 @@ Remember this interface must be accesible from both the client side and the serv
 To create the server side implementation you only need to create a java class that implements your service interface.
 
 ```java
-package com.sample.shared;
+package com.sample.server;
 
-import io.mateu.ui.core.communication.Service;
+import com.sample.shared.MyFirstService;
 
 /**
  * Created by miguel on 7/6/17.
  */
-@Service
-public interface MyFirstService {
-
-    public String echo(String msg);
-
+public class MyFirstServiceImpl implements MyFirstService {
+    @Override
+    public String echo(String msg) {
+        System.out.println("This happens in the server");
+        return msg;
+    }
 }
 
 ```
