@@ -47,6 +47,13 @@ To consume this service from your client side code you would follow this pattern
 ```java
 ```
 
+Please note that you must consume the web service in an asynchronous way. This is so as this code will be transpiled to javascript and will run in a browser, so it is better to .
+
+> considerar cliente síncrono
+
+The good point is that mateu-ui will create the asynchronous client for us, so we only need to use it.
+
+
    
 
 
