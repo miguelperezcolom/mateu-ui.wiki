@@ -57,6 +57,21 @@
   - states (hidden, disable)
   - variations (avatar, bordered, fluid, rounded, circular, vertically aligned, centered, spaced, floated, size)
   - groups
+- inputs
+  - states (focus, loading, disabled, error)
+  - variations (icon, labeled, action, transparent, inverted, fluid, size)
+- label
+  - image
+  - pointing
+  - corner
+  - tag
+  - ribbon
+  - attached
+  - horizontal
+  - floating
+  - content (detail, icon, image, link)
+  - variations (circular, basic, colored, size)
+  - groups (size, colored, tag, circular)
 
 
 
