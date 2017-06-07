@@ -5,7 +5,7 @@
         * [Add a simple view](Add-a-simple-view)
         * [More complex views](More-complex-views)
         * [Data binding](Data-binding)
-        * [Send data to server](Send-data-to-server)
+        * [Interchange data with server](Interchange-data-with-server)
         * [Add a list view](Add-a-list-view)
         * [Add a CRUD](Add-a-CRUD)
         * [Add authentication](Add-authentication)     
