@@ -36,6 +36,16 @@ Some of them are:
 
 ## Dynamic content
 
+When you build your view there use to be parts of that view that must be shown or hidden according to some of the values.
+
+For instance, depending on the type of object some attributes apply and some attributes do not.
+
+To accomplish this, we attach listeners to the data model attributes to hide / show view content.
+
+```java
+```
+
 ## Calculated values
+
 
 
