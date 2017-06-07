@@ -8,7 +8,9 @@ This is the big picture:
 
 
 
-This way of work is quite useful as you can easily interchange with the server all the view data. You can also use it to reproduce a concrete state of your app or for doing unit testing.
+This way of work is quite useful as you can easily interchange with the server all the view data, or serialize it. 
+
+You can also use it to reproduce a concrete state of your app or for doing unit testing.
 
 
 ## Reading field values
