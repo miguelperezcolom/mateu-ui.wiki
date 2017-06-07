@@ -31,6 +31,19 @@ To publish a web services you should always follow this list:
 To define your web service you only need to create a java interface and annotate it with the @Service annotation
 
 ```java
+package com.sample.shared;
+
+import io.mateu.ui.core.communication.Service;
+
+/**
+ * Created by miguel on 7/6/17.
+ */
+@Service
+public interface MyFirstService {
+
+    public String echo(String msg);
+
+}
 ```
 
 Remember this interface must be accesible from both the client side and the server side code. I usually create a client, a shared and a server module. The I add the shared module as a dependency for both the client and the server modules.
