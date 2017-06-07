@@ -1,6 +1,6 @@
 Vaadin is an excellent framework and it works great.
 
-I have always preferred to transpile my client side code to javascript to create pure client apps, moving my apps weight from the server to the client browser, but I have always liked Vaadin. 
+I have always preferred to transpile my client side code to javascript to create pure client apps, moving my apps weight from the server to the browser, but I have always liked Vaadin. 
 
 It is definitely a wonderful framework and I enjoy it very much.   
 
