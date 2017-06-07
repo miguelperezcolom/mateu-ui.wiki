@@ -38,6 +38,20 @@ Remember this interface must be accesible from both the client side and the serv
 To create the server side implementation you only need to create a java class that implements your service interface.
 
 ```java
+package com.sample.shared;
+
+import io.mateu.ui.core.communication.Service;
+
+/**
+ * Created by miguel on 7/6/17.
+ */
+@Service
+public interface MyFirstService {
+
+    public String echo(String msg);
+
+}
+
 ```
 
 This class would be placed in the server module.
