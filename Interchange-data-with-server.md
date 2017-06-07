@@ -13,7 +13,7 @@ There is a chapter of this user manual dedicated to server side vs client side a
 
 For server side apps there is no need to communicate with the server, as your code is in fact already running inside the server.
 
-This means that you can access your server side resources (e.g. database, file system, ...) directly from your code.
+This means that you can access your server side resources (e.g. database, file system, ...) directly from your UI code.
 
 
 ## Client side apps
