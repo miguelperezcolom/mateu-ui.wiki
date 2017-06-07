@@ -1,6 +1,6 @@
 With mateu ui you can build client side and server side apps.
 
-## What's is the difference?
+## What's the difference?
 
 Mateu-ui apps are finally deployed to web.
 
