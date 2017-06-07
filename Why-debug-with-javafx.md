@@ -1,6 +1,6 @@
 Well, the answer is easy: because of startup time.
 
-At the begining I used GWT to create the web side of my apps. It is a wonderful tool but, as your code grows, compilation times go higher and higher.
+At the begining I used GWT to create the web side of my apps. It is a wonderful tool but, as your code grows, compilation times become higher and higher.
 
 It could even take minutes to compile our app, so I searched for solutions.
 
