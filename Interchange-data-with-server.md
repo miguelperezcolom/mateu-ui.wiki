@@ -7,4 +7,18 @@ In server side apps all of your mateu-ui app runs inside the server, and the cli
 
 For client side apps all of your mateu-ui app is transpiled to javascript and run in the browser.
 
+There is a chapter of this user manual dedicated to server side vs client side apps.
 
+## server side app
+
+For server side apps there is no need to communicate with the server, as your code is in fact already running inside the server.
+
+This means that you can access your server side resources (e.g. database, file system, ...) directly from your code.
+
+
+## client side apps
+
+In client side apps you need to create a communication layer to call server side code from you mateu-ui app.
+
+
+  
