@@ -45,7 +45,15 @@ To accomplish this, we attach listeners to the data model attributes to hide / s
 ```java
 ```
 
+If you do not want to show / hide view content but add / remove content you can also do it.
+
+Here you have and example:
+
+```java
+```
+
 ## Calculated values
+
 
 
 
