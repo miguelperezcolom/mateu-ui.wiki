@@ -20,5 +20,34 @@ This means that you can access your server side resources (e.g. database, file s
 
 In client side apps you need to create a communication layer to call server side code from you mateu-ui app.
 
+You will create the communication layer by publishing web services.
+
+To publish a web services you should always follow this list:
+
+- create the interface which defines your service
+- create the implementation class on your server side code
+- consume the web service from your client side code
+
+To define your web service you only need to create a java interface and annotate it with the @Service annotation
+
+```java
+```
+
+Remember this interface must be accesible from both the client side and the server side code. I usually create a client, a shared and a server module. The I add the shared module as a dependency for both the client and the server modules.
+
+To create the server side implementation you only need to create a java class that implements your service interface.
+
+```java
+```
+
+This class would be placed in the server module.
+
+To consume this service from your client side code you would follow this pattern:
+
+```java
+```
+
+   
+
 
   
