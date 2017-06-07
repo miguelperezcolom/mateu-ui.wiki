@@ -2,7 +2,7 @@ In mateu-ui you do not access field values directly.
 
 Instead, you access the data model which is automatically created and binded to your view fields.
 
-So, each view has its own data model and you will use it both for updating your view and for reading which values have been entered in your fields.
+So, each view has its own data model and you will use it both for updating your view and for reading the values that have been entered in your fields.
 
 This schema shows how it works:
 
