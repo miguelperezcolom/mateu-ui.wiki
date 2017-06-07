@@ -1,7 +1,7 @@
 There are 2 ways of building your mateu-ui app
 
-- server side app
-- client side app
+- as a server side app
+- as a client side app
 
 In server side apps all of your mateu-ui app runs inside the server, and the client side UI is updated when needed.
 
