@@ -8,7 +8,13 @@ This is the big picture:
 
 
 
-This way of work is quite useful as you can easily interchange with the server all the view data, or serialize it. 
+This way of work is quite useful as you can easily interchange with the server all the view data, or serialize it.
+
+NOTA: añadir utilidad para ver data serializado, insertar json data
+
+```java
+```
+ 
 
 You can also use it to reproduce a concrete state of your app or for doing unit testing.
 
