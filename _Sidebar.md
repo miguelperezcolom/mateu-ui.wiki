@@ -13,7 +13,7 @@
         * [Our app grows: add areas and modules](Our-app-grows%3A-add-areas-and-modules)         
     * [Development flow](Development-flow)
     * [Why debug with javafx](Why-debug-with-javafx)
-    * [Why not rely on Vaadin](Why-not-rely-on-Vaadin)
+    * [Why not just rely on Vaadin](Why-not-just-rely-on-Vaadin)
     * [App topology](App-topology)
     * [Internationalization](Internationalization)
     * [Taking advantage of inheritance](Taking-advantage-of-inheritance) 
