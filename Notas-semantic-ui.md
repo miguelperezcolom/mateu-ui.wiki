@@ -134,7 +134,16 @@
   - states (hover, down, active)
   - variations (fixed (fijado a un lado de su contexto), stackable (se puede apilar en móviles), inverted, colored, icons, labeled icon, fluid (toma el ancho de su contenedor), compact (ocupa solo el espacio necesario), evenly divided (mismo espacio para cada item), attached, size
   - items variations (fitted (elimina el padding, vertical u horizontalmente), borderless)     
-
+- message
+  - types (message, list message, icon, dismissable block)
+  - states (hidden, visible)
+  - variations (floating (sobre el contenido con el que está relacionado), compact, attached, warning, info, positive/success, negative/error, colored, size)
+- table
+  - types (table, definition, structured)
+  - states (positive/negative)
+  - cell states (error, warning, active, disabled)
+  - variations (single line, fixed, stacking, selectable row, selectable cell, vertial alignment, text alignment, striped, celled, basic, colapsing cell, column count, column width, collapsing, colored, inverted, sortable, full-width header/footer, padded, compact, size)
+ 
 
 
 
