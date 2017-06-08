@@ -173,6 +173,42 @@
 
 # modules
  
+- accordion
+  - types (accordion, styled)
+  - variations (fluid, inverted)
+- checkbox
+  - types (checkbox, radio, slider, toggle)
+  - states (read-only, checked, indeterminate, disabled)
+  - variations (fitted)
+- dimmer (oculta distracciones para resaltar un contenido particular)
+  - types (dimmer, content dimmer, pag dimmer)
+  - states (active, disabled)
+  - variations (dimmable, blurring, dimmer, simple dimmer, inverted dimmer)
+- dropdown
+  - types (dropdown, selection, search selection, multiple selection, multiple search selection, search dropdown, search-in-menu, inline, pointing, floating, simple)
+  - content (header, divider, icon, description, label, message, floated content, input, image)
+  - states (loading, error, active, disabled)
+  - variations (scrolling, compact, fluid, menu direction)
+- embed
+  - responsive aspect ratio
+  - only load after interaction
+- modal
+  - types (modal, basic)
+  - content (header, content, image content)
+  - actions (una fila de acciones)
+  - variations (full screen, size)
+  - states (active)
+- nag (un mensaje importante que persiste hasta que el usuario lo cierra)
+- popup
+  - types (javascript: popup, titled, html, pre-existing | no javascript: tooltip)
+  - variations (basic, width, fluid, size, flowing, inverted)
+- progress
+  - types (standard, indicating)
+  - content (bar, progress, label)
+  - states (active, success, warning, error, disabled)
+  - variations (inverted, attached, size, color, inverted color)
+- rating
+
 
 
 
