@@ -10,6 +10,8 @@ To do so, we just need to override the needsAuthentication() method to make it r
 
 ## Google Sign-on as default authentication
 
+> si permitimos que entre cualquiera, o si antes lo hemos dado de alta en nuestro sistema
+
 > lo completamos con nuestros permisos
 
 > api id utilizando un propiedad de la jvm o en el código, como un fichero mateu-app.properties. También sobreescribiendo un método en nuestra app
