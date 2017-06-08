@@ -12,7 +12,7 @@ To do so, we just need to override the needsAuthentication() method to make it r
 
 > lo completamos con nuestros permisos
 
-> api id utilizando un propiedad de la jvm o en el código, como un fichero mateu-app.properties
+> api id utilizando un propiedad de la jvm o en el código, como un fichero mateu-app.properties. También sobreescribiendo un método en nuestra app
 
 ## Provide your own authentication logic
 
