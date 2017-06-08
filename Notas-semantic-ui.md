@@ -208,7 +208,39 @@
   - states (active, success, warning, error, disabled)
   - variations (inverted, attached, size, color, inverted color)
 - rating
+  - types (rating, star, heart)
+  - variations (size)
+- search
+  - types (standard, category, local search)
+  - states (loading)
+  - variations (fluid, aligned)
+- shape (un objeto tridimensional visualizado en u plano bidimensional)
+  - types (shape, cube, text)
+- sidebar (oculta contenido adicional a un lado de una página)
+  - types (sidebar)
+  - states (sidebar: visible, pusher: dimmed)
+  - variations (direction, width)
+- sticky (se pega al viewport del browser mientras el contenido es escrolado)
+  - a contenido adyacente
+  - pushing
+  - oversized content (más grande que el contenido con el que está relacionado)
+  - pegado a su propio contexto
+- tab (sección oculta de contenido que se activa con un menú)
+  - type (tab)
+  - states (active, loading)
+- transition
+  - scale, fade, flip, drop, fly, swing, browse, slide
+  - static animations: jiggle, flash, shake, pulse, tada, bounce
 
+# behaviours
+- api
+- form validation
+  - usage (specifying validation rules, parsing parameters to rules, customizing prompts, matching fields)
+  - rules (validation rules: empty, content type, payment, specified content, legth, matching fields, selection count | adding custom rules)
+  - built-in events
+  - manipulating forms (reset/clear fields, writing values, getting values)
+- visibility
+  - infinite scroll, lazy loading images, reactive content, sticky headers, event tracking
 
 
 
