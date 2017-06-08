@@ -127,7 +127,13 @@
   - rows (grouping, clearing content (para variaciones **floated**), special grids (como **divided** o **celled** necesitan filas para aplicar el formato correctamente))
   - varying grids (nesting grids (grids dentro de grids), colored (solo si no es padded grid), automatic column count (equal width es útil cuando no conocemos de antemano el nº de columnas), centering content (usable si una fila no ocupa las 16 columnas del grid), significant word order (Left floated right aligned column)))
   - responsive grids (containers (se pueden utilizar junto con un grid para ajustar los contenidos de una página), stackable (apilará automáticamente las filas en una única columna cuando estemos en un dispositivo móvil), reverse order (permite invertir el orden de las columnas según el dispositivo), doubling (doblará el ancho de las columnas en cada salto de dispositivo), manual tweaks (se puede especificar el ancho de las columnas por dispositivo)) 
- 
+- menu
+  - un menú visualiza acciones de navegación agrupadas
+  - types (menu, secondary menu (para restar importancia a sus contenidos), pointing (un menú puede apuntar para mostrar su relación con un contenido cercano), tabular, text, vertical menu, pagination)
+  - content (header, text, input, button, link item, dropdown item, popup menu (para grandes menús), search, menu, sub menu)
+  - states (hover, down, active)
+  - variations (fixed (fijado a un lado de su contexto), stackable (se puede apilar en móviles), inverted, colored, icons, labeled icon, fluid (toma el ancho de su contenedor), compact (ocupa solo el espacio necesario), evenly divided (mismo espacio para cada item), attached, size
+  - items variations (fitted (elimina el padding, vertical u horizontalmente), borderless)     
 
 
 
