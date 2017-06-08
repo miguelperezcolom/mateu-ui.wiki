@@ -1,0 +1,31 @@
+If we have private content inside our app we will need to add authentication behaviour.
+
+To do so, we just need to override the needsAuthentication() method to make it return true.
+
+```java
+```
+
+> realmente hace falta? No podemos deducirlo del hecho de que haya contenido privado?
+
+
+## Google Sign-on as default authentication
+
+## Provide your own authentication logic
+
+From this moment, a "login" option appears so a user can authenticate and access the private side of our app.
+
+To authenticate a user will have to enter a login and password.
+
+A user is also able to recover its password by entering its login or email.
+
+Once we have authenticated we can change our password, edit our profile (name and email) or upload a photo.
+
+## Override the default logic behind authentication
+
+Mateu-ui provides a dummy logic for authentication feature.
+ 
+You will want to provide your our logic to allow user authentication. 
+
+
+
+ 
