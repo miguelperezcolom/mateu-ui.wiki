@@ -116,7 +116,17 @@
   - form variations (size, equal width, inverted)
   - field variations (inline, width, required)
   - group variations (evenly divided, grouped fields, equal width, inline)
-
+- grid
+  - estructura históricamente utilizada para alinear espacios negativos en diseños
+  - columnas (deben expresar su ancho en proporción al ancho total disponible para la fila (16 unidades))
+  - filas (grupos de columnas alineadas horizontalmente)
+  - gutters (espacios entre columnas. mejoran la legibilidad proveyendo espacio negativo entre los elementos de la página. Si tamaño es constante independientemente del ancho del grid o de cuantas columnas hay en la fila. Para incrementar el ancho se puede utilizar la variante **relaxed grid**)
+  - negative margins (para que la primera y la última columna se alinean con el contenido fuera del grid. Para evitarlo se puede utilizar la variación **padded grid**)
+  - page grids (los grids son fluidos y se cogen al ancho máximo disponible. Los containers están diseñados para limitar el contenido de la página a un ancho máximo razonable en función del tamaño de la pantalla del usuario. Los page grids se utilizaban también para limitar el ancho. Deprecated!)
+  - columnas (automatic flow (la mayoría de los grids no necesitan especificar filas. El contenido fluirá a la siguiente fila cuando todas las columnas del grid se han utilizado en la fila actual), column content (puesto de las columnas utilizan padding para crear gutters, el estilo del contenido no se puede aplicar directamente a las columnas, sino a los elementos dentro de las columnas)), column widths
+  - rows (grouping, clearing content (para variaciones **floated**), special grids (como **divided** o **celled** necesitan filas para aplicar el formato correctamente))
+  - varying grids (nesting grids (grids dentro de grids), colored (solo si no es padded grid), automatic column count (equal width es útil cuando no conocemos de antemano el nº de columnas), centering content (usable si una fila no ocupa las 16 columnas del grid), significant word order (Left floated right aligned column)))
+  - responsive grids (containers (se pueden utilizar junto con un grid para ajustar los contenidos de una página), stackable (apilará automáticamente las filas en una única columna cuando estemos en un dispositivo móvil), reverse order (permite invertir el orden de las columnas según el dispositivo), doubling (doblará el ancho de las columnas en cada salto de dispositivo), manual tweaks (se puede especificar el ancho de las columnas por dispositivo)) 
  
 
 
