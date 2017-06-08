@@ -10,7 +10,7 @@ To do so, we just need to override the needsAuthentication() method to make it r
 
 ## Google Sign-on as default authentication
 
-> si permitimos que entre cualquiera, o si antes lo hemos dado de alta en nuestro sistema. Algo del tipo checkGoogleUser() que si devuelve true puede entrar.
+> si permitimos que entre cualquiera, o si antes lo hemos dado de alta en nuestro sistema. Algo del tipo validateGoogleUser() que devuelve un UserData o lanza una excepción.
 
 > lo completamos con nuestros permisos
 
