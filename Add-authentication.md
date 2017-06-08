@@ -10,6 +10,8 @@ To do so, we just need to override the needsAuthentication() method to make it r
 
 ## Google Sign-on as default authentication
 
+> lo completamos con nuestros permisos
+
 ## Provide your own authentication logic
 
 From this moment, a "login" option appears so a user can authenticate and access the private side of our app.
