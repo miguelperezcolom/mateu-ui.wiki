@@ -16,7 +16,7 @@ f.add(new TextField("name", "Name")).add(new TextField("surname", "Surname"))
 
 ## Fields disposition
 
-By default mateu-ui will distribute correctly the view content, in a responsive way, like in the example below
+By default mateu-ui will correctly distribute the view content, in a responsive way, like in the example below
 
 ![Default content disposition](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox6.png?raw=true)
 
