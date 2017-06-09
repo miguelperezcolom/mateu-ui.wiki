@@ -9,7 +9,7 @@ Why not having exactly that? A way to just say which will be our app menu, etc.
 That's one of the points that mateu-ui aims to address.   
 
 
-With java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want to.
+By means of java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want to.
 
 
 ## Tech background
