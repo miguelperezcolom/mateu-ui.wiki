@@ -3,4 +3,4 @@ A CRUD view is just a list view with a method that return the editor for each ro
 
 ## Editor view
 
-### Load and save
+### Load and save editor's data
