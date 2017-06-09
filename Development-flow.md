@@ -17,7 +17,7 @@ At any moment you can test the web variant of your app by issuing
 And opening the url http://localhost:8080 in your browser.
 
 
-Finally create the war and deploy it to a servlet container.
+Finally you will create the war and deploy it to a servlet container.
 
     mvn deploy  
 
