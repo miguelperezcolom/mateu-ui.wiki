@@ -2,7 +2,8 @@ First you will have to create a new project using our maven/gradle archetype:
 
     mvn -B archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=serverside-app-quickstart-archetype -DarchetypeVersion=1.0-SNAPSHOT -DgroupId=org.test -DartifactId=mateu-app -Dversion=1.0-SNAPSHOT
     cd mateu-app
-    mvn test -Pdesktop
+    mvn test -P run-locally
+
 
 This will create your project and, at the end, run the hello world app.
 
