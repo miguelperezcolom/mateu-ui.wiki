@@ -1,20 +1,32 @@
 Mateu-UI is a framework for easily writing apps, mainly backoffice apps.
 
+## Mateu-ui's apps
+
+Mateu-ui does not only provides components to build our apps, but it also provides a definition of app.
+
+With java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want.
+
+An app usually has public and private content, a menu, authentication mechanism, etc.
+
+Why not having exactly that? A way to just say which will be our app menu, etc.
+
+That's one of the points that mateu-ui aims to address.   
+
+## Tech background
+
 It positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
 ![big picture](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/diagrama1.png?raw=true)
 
 
 
-It is born as an answer to 2 needs: protect us against all these new awesome technologies and easy and speed up our development.
+Mateu-ui aims to protect us against all these new awesome technologies and easy and speed up our development.
 
-It also provides a set of high level classes and interfaces to easily create our app components (like CRUDs, editors, etc).
-
-So, we will develop our app in a UI technology agnostic way and, if a new awesome UI technology or framework arises, we will just add a new port and deploy our app using this new port.
+With mateu-ui we will develop our app in a UI technology agnostic way and, if a new awesome UI technology or framework arises, we will just add a new port and deploy our app using this new port.
 
 Here some features:
 
-- it is for building bussiness applications (not for building websites. For doing that please check mateu-cms)
+- it is for building business applications (not for building websites. For doing that please check mateu-cms)
 - it is for developers
 - you only need to know basic java (not html, no javascript, no ...)
 - define your screens using fluent style, plain java
@@ -24,7 +36,7 @@ Here some features:
 It aims to reach several goals:
 
 - protect you against technologies trends
-- let you focus on bussiness problems, not on ui
+- let you focus on business problems, not on ui
 - hide client-server communication implementation
 - limit developer freedom (yes, I know it does not sound nice, but it is very important) by forcing good practices
 
