@@ -9,7 +9,7 @@ Once you have created your project add your own menus, views, etc to the app and
 
     mvn test -P run-locally
 
-At any moment you can test your app in the web by issuing
+At any moment you can test the web variant of your app by issuing
 
     mvn jetty:run
 
