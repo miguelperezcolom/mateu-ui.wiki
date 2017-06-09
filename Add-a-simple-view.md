@@ -27,7 +27,7 @@ public class MyFirstView extends AbstractView {
 
 ```
 
-And then we will modify one of the menu options to open our view:
+And then we will modify one of our app's menu options to open our view:
 
 
 ```java
