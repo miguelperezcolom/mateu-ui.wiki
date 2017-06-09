@@ -9,6 +9,13 @@ Once you have created your project add your own menus, views, etc to the app and
 
     mvn test -P run-locally
 
+At any moment you can test your app in the web by issuing
+
+    mvn jetty:run
+
+
+And opening the url http://localhost:8080 in your browser.
+
 
 Finally create the war and deploy it to a servlet container.
 
