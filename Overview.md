@@ -24,7 +24,7 @@ Mateu-ui aims to protect us against all these new awesome technologies and easy 
 
 With mateu-ui we will develop our app in a UI technology agnostic way and, if a new awesome UI technology or framework arises, we will just add a new port and deploy our app using this new port.
 
-## Big picture
+## Features and goals
 
 Here some features:
 
