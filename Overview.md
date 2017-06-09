@@ -2,15 +2,16 @@ Mateu-UI is a framework for easily writing apps, mainly backoffice apps.
 
 ## Mateu-ui's apps
 
-Mateu-ui does not only provides components to build our apps, but it also provides a definition of app.
-
-With java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want.
-
 An app usually has public and private content, a menu, authentication mechanism, etc.
 
 Why not having exactly that? A way to just say which will be our app menu, etc.
 
 That's one of the points that mateu-ui aims to address.   
+
+To accomplish it Mateu-ui does not only provides components to build our apps, but it also provides a definition of app.
+
+With java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want to.
+
 
 ## Tech background
 
