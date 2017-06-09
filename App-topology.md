@@ -10,6 +10,10 @@ As soon as you declare private content mateu-ui will provide authentication.
 
 Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a name and a list of modules and each module provides a list of menu options. 
 
+When running the web version of our app the user will only work inside an area at a moment and he will only see the menus of that area.
+
+The user is able to switch between areas by using the app menu.
+
 ![App topology](http://yuml.me/c07265c0.svg)
 
 http://yuml.me/edit/c07265c0
