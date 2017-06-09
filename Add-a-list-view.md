@@ -50,6 +50,8 @@ public class MyFirstListView extends AbstractListView {
 
 ```
 
+> por defecto coger el nº de registros del resultado, y el nº de páginas será 1
+
 This will be the result: 
 
 
