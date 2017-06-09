@@ -4,9 +4,9 @@ A mateu-UI app has:
 - private content
 - a menu, which guides us to our app content
 
-Mateu-UI also provides authentication if you say you need it.
+By content I mean a set of views and actions.
 
-> By content I mean a set of views and actions.
+As soon as you declare private content mateu-ui will provide authentication.
 
 Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a name and a list of modules and each module provides a list of menu options. 
 
