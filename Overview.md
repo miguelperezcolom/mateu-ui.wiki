@@ -12,7 +12,7 @@ By means of java classes and interfaces mateu-ui is giving you a way for describ
 
 Usual app functionalities like recently opened views, last searches or forgot password are already there for you. You do not even have to declare them.  
 
-## Tech background
+## Develop in desktop, deploy to web
 
 Mateu-ui positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
