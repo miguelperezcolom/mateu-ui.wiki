@@ -9,7 +9,7 @@ At the end of this manual you'll find a complete list of supported fields and co
 Whenever possible I have tried to allow fluent style coding, like in the example below:
 
 ```java
-f.add(new TextField("name", "Name")).add(new TextField("surname", "Surname"))
+new BaseView("Text view").add(new TextField("name", "Name")).add(new TextField("surname", "Surname"))
                 .startRow().add(new DateField("birthDate", "Birth date"))
                 .add(new CheckBoxField("beerAdict", "Likes beer"));
 ```
