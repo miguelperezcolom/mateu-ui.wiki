@@ -22,6 +22,7 @@
     * [Available components](Available-components)
         * [App components](App-components)
         * [Views](Views)
-        * [Fields](Fields)
-        * [Grids](Grids)
-        * [Data](Data)
+        * View content
+            * [Fields](Fields)
+            * [Grids](Grids)
+            * [Data](Data)
