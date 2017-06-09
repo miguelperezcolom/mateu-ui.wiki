@@ -7,6 +7,10 @@ To do so, we just need to override the needsAuthentication() method to make it r
 
 > realmente hace falta? No podemos deducirlo del hecho de que haya contenido privado?
 
+## Sign up
+
+You can decide wether a user can sign up (create a new account) or not.
+
 
 ## Google Sign-on as default authentication
 
