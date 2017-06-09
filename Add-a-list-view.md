@@ -54,3 +54,20 @@ This will be the result:
 
 
 ![My first list view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox7.png?raw=true)
+
+
+Please note that, by default, the search starts as soon as the list view is opened. You can change this behaviour by overriding the method isSearchOnOpen()
+
+```java
+```
+
+> crear método y ejemplo
+
+
+## Add parameters 
+
+## SQL list view
+
+
+
+ 
