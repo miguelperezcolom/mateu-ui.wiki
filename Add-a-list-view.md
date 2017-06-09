@@ -1,4 +1,4 @@
-A list view is a view with some a form, a search button and a grid.
+A list view is a view with a form, a search button and a grid.
 
 As soon as you click the search button a call to he method rpc() is done and, as soon as the result is available, it is shown inside a grid.
 
