@@ -59,6 +59,8 @@ This will be the result:
 
 Please note that the callback passed to the rpc() method expects a Data object. Data shown in the list view correspond to the _data entry of that Data object, and that columns ids must match the attributes of each row Data object.  
 
+Usually that data will come from a sql query, the contents of a file or a call to a web service.
+
 By default the search starts as soon as the list view is opened. You can change this behaviour by overriding the method isSearchOnOpen()
 
 ```java
