@@ -242,7 +242,7 @@
 - visibility
   - infinite scroll, lazy loading images, reactive content, sticky headers, event tracking
 
-#implementaciones
+# implementaciones
 
 - react
 - meteor
