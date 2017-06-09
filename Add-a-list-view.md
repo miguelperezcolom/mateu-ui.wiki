@@ -1,0 +1,56 @@
+A list view is a view with some a form, a search button and a grid.
+
+As soon as you click the search button a call to he method rpc() is done and, as soon as the result is available, it is shown inside a grid.
+
+In order to create a list view we must extend the class AbstractView and fill some methods:
+
+```java
+
+package com.sample.helloWorld;
+
+import com.google.common.collect.Lists;
+import io.mateu.ui.core.client.components.fields.grids.columns.AbstractColumn;
+import io.mateu.ui.core.client.components.fields.grids.columns.OutputColumn;
+import io.mateu.ui.core.client.views.AbstractListView;
+import io.mateu.ui.core.shared.AsyncCallback;
+import io.mateu.ui.core.shared.Data;
+
+import java.util.List;
+
+/**
+ * Created by miguel on 10/6/17.
+ */
+public class MyFirstListView extends AbstractListView {
+
+    @Override
+    public String getTitle() {
+        return "My first list view";
+    }
+
+    @Override
+    public List<AbstractColumn> createColumns() {
+        return Lists.newArrayList(
+                new OutputColumn("name", "Name", 100)
+                , new OutputColumn("surname", "Surname", 100)
+        );
+    }
+
+    @Override
+    public void rpc(Data parameters, AsyncCallback<Data> asyncCallback) {
+        Data data = new Data();
+        data.getList("_data").add(new Data("name", "Mateu", "surname", "Pérez"));
+        data.getList("_data").add(new Data("name", "Antònia", "surname", "Galmés"));
+        data.getList("_data").add(new Data("name", "Miguel", "surname", "Pérez"));
+
+        asyncCallback.onSuccess(data);
+    }
+
+}
+
+
+```
+
+This will be the result: 
+
+
+![My first list view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox7.png?raw=true)
