@@ -6,7 +6,7 @@ A mateu-UI app has:
 
 Mateu-UI also provides authentication if you say you need it.
 
-Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a name and a list of modules and each module provides a list of menú options. 
+Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a name and a list of modules and each module provides a list of menu options. 
 
 ![App topology](http://yuml.me/c07265c0.svg)
 
