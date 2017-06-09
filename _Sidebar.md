@@ -11,7 +11,7 @@
         * [Add authentication](Add-authentication)     
         * [Add an app searcher](Add-an-app-searcher)     
         * [Our app grows: add areas and modules](Our-app-grows%3A-add-areas-and-modules)   
-        * [Generate content](Generate-content)      
+        * [Deliver files](Deliver-files)      
     * [Development flow](Development-flow)
     * [Why debug with javafx](Why-debug-with-javafx)
     * [Why not just rely on Vaadin](Why-not-just-rely-on-Vaadin)
