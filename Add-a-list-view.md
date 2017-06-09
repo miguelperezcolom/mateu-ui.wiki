@@ -55,6 +55,7 @@ This will be the result:
 
 ![My first list view](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox7.png?raw=true)
 
+Please note that the callback passed to the rpc() method expects a Data object. Data shown in the list view correspond to the _data entry of that Data object, and that columns ids must match the attributes of each row Data object.  
 
 Please note that, by default, the search starts as soon as the list view is opened. You can change this behaviour by overriding the method isSearchOnOpen()
 
