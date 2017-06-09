@@ -10,7 +10,7 @@ Once you have created your project add your own menus, views, etc to the app and
     mvn test -P run-locally
 
 
-Then create the war and, optionally, deploy it to a servlet container.
+Finally create the war and deploy it to a servlet container.
 
     mvn deploy  
 
