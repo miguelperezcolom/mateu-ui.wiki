@@ -15,7 +15,7 @@ With java classes and interfaces mateu-ui is giving you a way for describing you
 
 ## Tech background
 
-It positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
+Mateu-ui positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
 ![big picture](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/diagrama1.png?raw=true)
 
