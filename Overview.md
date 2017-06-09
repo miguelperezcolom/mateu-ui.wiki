@@ -8,9 +8,9 @@ Why not having exactly that? A way to just say which will be our app menu, etc.
 
 That's one of the points that mateu-ui aims to address.   
 
-
 By means of java classes and interfaces mateu-ui is giving you a way for describing your app at a high level, so you do not have to build each component of your app if you do not want to.
 
+Usual app functionalities like recently opened views, last searches or forgot password are already there for you. You do not even have to declare them.  
 
 ## Tech background
 
