@@ -23,6 +23,7 @@
         * [App components](App-components)
         * [Views](Views)
         * View content
+            * [General](General)
             * [Fields](Fields)
             * [Grids](Grids)
             * [Data](Data)
