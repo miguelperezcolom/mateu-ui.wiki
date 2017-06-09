@@ -8,6 +8,8 @@ By content I mean a set of views and actions.
 
 As soon as you declare private content mateu-ui will provide authentication.
 
+The user will only see the public content until he authenticates. Since then he will be able to see the private content.
+
 ## Areas and modules
 
 Our **content** will be organized in **areas** and **modules**, so an app will provide a list of areas, and each area will provide a name and a list of modules and each module provides a list of menu options. 
