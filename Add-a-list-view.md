@@ -127,3 +127,72 @@ public class MyServerSideApp extends BaseServerSideApp {
 Then you must add a META-INF/services/io.mateu.ui.ServerSideApp file to your project pointing to your ServerApp class.
 
     com.sample.helloWorld.MyServerSideApp 
+
+
+At this moment our main concern is the method getJdbcDataSource(). You must fill it in order to make the SQLListView work.
+
+You can do it any way you like (creating the datasource by yourself, by jndi, spring, CDi, ...).
+
+Now we can create our SQLListView:
+
+```java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.client.app.MateuUI;
+import io.mateu.ui.core.client.components.fields.TextField;
+import io.mateu.ui.core.client.components.fields.grids.columns.AbstractColumn;
+import io.mateu.ui.core.client.components.fields.grids.columns.OutputColumn;
+import io.mateu.ui.core.client.views.AbstractEditorView;
+import io.mateu.ui.core.client.views.AbstractSqlListView;
+import io.mateu.ui.core.client.views.BaseEditorView;
+import io.mateu.ui.core.shared.AsyncCallback;
+import io.mateu.ui.core.shared.Data;
+
+import java.util.Arrays;
+import java.util.List;
+
+/**
+ * Created by miguel on 10/6/17.
+ */
+public class MyFirstSQLListView extends AbstractSqlListView {
+    
+    @Override
+    public String getSql() {
+        String sql = "select id,codetime,address, beat , crimedescr from crimes where id = id ";
+        if (!getData().isEmpty("fn")) {
+            sql += " and lower(address) like '%" + 
+                    getData().getString("fn").toLowerCase().replaceAll("'", "''") + "%'";
+        }
+        if (!getData().isEmpty("ln")) {
+            sql += " and lower(crimedescr) like '%" + 
+                    getData().getString("ln").toLowerCase().replaceAll("'", "''") + "%'";
+        }
+        sql += " order by id";
+        return sql;
+    }
+
+    @Override
+    public List<AbstractColumn> createColumns() {
+        return Arrays.asList(
+                new OutputColumn("col1", "Code time", 100)
+                , new OutputColumn("col2", "Address", 200)
+                , new OutputColumn("col3", "Beat", 50)
+                , new OutputColumn("col4", "Crime descr.", 200)
+        );
+    }
+
+    @Override
+    public String getTitle() {
+        return "My first sql list view";
+    }
+
+    @Override
+    public void build() {
+        add(new TextField("fn", "Address").setRequired(true))
+                .add(new TextField("ln", "Crime description"))
+        ;
+    }
+    
+}
+
+```
