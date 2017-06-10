@@ -1,5 +1,8 @@
 Mateu-UI is a framework for easily writing apps, mainly backoffice apps.
 
+![big picture](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/diagrama1.png?raw=true)
+
+
 ## Mateu-ui's apps
 
 An app usually has public and private content, a menu, authentication mechanism, etc.
@@ -16,7 +19,7 @@ Usual app functionalities like recently opened views, last searches or forgot pa
 
 Mateu-ui positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
-![big picture](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/diagrama1.png?raw=true)
+![Mateu-ui on top of other technologies](http://yuml.me/cbfb69ac.svg)
 
 
 
