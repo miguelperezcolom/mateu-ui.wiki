@@ -16,6 +16,9 @@ Inicio | Fin | Tarea
 11 sept | 17 sept | APP
 
 ## 1 completar manual y añadir páginas que faltan
+
+> 1 semana
+
 - [ ] L-12 completar y añadir las páginas que faltan en el manual de usuario
 - [ ] M-13 completar funcionalidades
   - google sign-on
@@ -28,6 +31,8 @@ Inicio | Fin | Tarea
 
 ## 2 crear componentes que faltan
 
+> 1 semana
+
 - [ ] L-19 tabla
 - [ ] M-20 hr, header, ...
 - [ ] X-21 grid
@@ -35,10 +40,23 @@ Inicio | Fin | Tarea
 
 ## 3 documentar como dar estilos
 
+> 2 días
+
 L-26 y M-26
 
 ## 4 port nativo con codename one
+
+> 2 semanas
+
 ## 5 port kotlinjs + html5
+
+> 2 semanas
+
 ## 6 port kotlinjs + react
+
+> 2 semanas
+
 ## 7 port kotlinjs + polymer
+
+> 2 semanas
 
