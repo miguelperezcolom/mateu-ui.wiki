@@ -29,9 +29,9 @@ Inicio | Fin | Tarea
 ## 2 crear componentes que faltan
 
 - [ ] L-19 tabla
-- [ ] M-20 hr, header, ...
+- [ ] M-20 hr, header, ...
 - [ ] X-21 grid
-- [ ] J-22 y V-23 semantic-ui
+- [ ] J-22 y V-23 semantic-ui
 
 ## 3 documentar como dar estilos
 
