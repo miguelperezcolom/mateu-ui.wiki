@@ -2,7 +2,7 @@ If we have private content inside our app we will need to add authentication beh
 
 It will happen automatically as soon as we declare some of our content as private.
 
-Anyway, we can force if y overwriting the xxx method in our app:
+Anyway, we can force if y overwriting the isAuthenticationNeeded() method in our app:
 
 ```java
 
