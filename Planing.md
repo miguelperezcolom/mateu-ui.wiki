@@ -46,7 +46,7 @@ L-26 y M-26
 
 ## 4 port nativo con codename one
 
-> 2 semanas
+> 2 semanas menos 2 días
 
 ## 5 port kotlinjs + html5
 
