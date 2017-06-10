@@ -26,10 +26,19 @@ Inicio | Fin | Tarea
   - pantallazos
 - [ ] J-15 documentar como desarrollar un port
 
-## 2 crear componentes
+## 2 crear componentes que faltan
 
 - [ ] L-19 tabla
 - [ ] M-20 hr, header, ...
 - [ ] X-21 grid
-- [ ] J-22 + V-23 semantic-ui
+- [ ] J-22 y V-23 semantic-ui
+
+## 3 documentar como dar estilos
+
+L-26 y M-26
+
+## 4 port nativo con codename one
+## 5 port kotlinjs + html5
+## 6 port kotlinjs + react
+## 7 port kotlinjs + polymer
 
