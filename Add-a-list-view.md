@@ -28,6 +28,11 @@ public class MyFirstListView extends AbstractListView {
     }
 
     @Override
+    public void build() {
+        
+    }
+
+    @Override
     public List<AbstractColumn> createColumns() {
         return Lists.newArrayList(
                 new OutputColumn("name", "Name", 100)
