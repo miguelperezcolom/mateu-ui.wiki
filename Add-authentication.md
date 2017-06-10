@@ -1,11 +1,26 @@
 If we have private content inside our app we will need to add authentication behaviour.
 
-To do so, we just need to override the needsAuthentication() method to make it return true.
+It will happen automatically as soon as we declare some of our content as private.
+
+Anyway, we can force if y overwriting the xxx method in our app:
 
 ```java
-```
 
-> realmente hace falta? No podemos deducirlo del hecho de que haya contenido privado?
+public class HelloWorldApp extends BaseApplication
+{
+
+    ...
+
+    @Override
+    public boolean isAuthenticationNeeded() {
+        return true;
+    }
+
+    ...
+
+}
+
+```
 
 ## Sign up
 
