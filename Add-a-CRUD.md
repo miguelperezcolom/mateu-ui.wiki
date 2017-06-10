@@ -95,8 +95,18 @@ public class CRUDCrimesView extends AbstractCRUDView {
 
 ```
 
+As you can see, it is just a sql list view with 2 new methods:
+
+- getNewEditorView()
+- delete(List<Data> selection, AsyncCallback<Void> callback)
+
 
 
 ## Editor view
 
-### Load and save editor's data
+The editor view is the view that will be used to edit one row's data.
+
+## Add and delete rows
+
+Mateu-ui will provide the need buttons to create new rows and to delete existing rows. 
+
