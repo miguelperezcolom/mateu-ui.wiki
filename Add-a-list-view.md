@@ -135,8 +135,11 @@ You can do it any way you like (creating the datasource by yourself, by jndi, sp
 Example:
 
 ```java
+
 ...
+
 import org.hsqldb.jdbc.JDBCDataSource;
+
 ...
 
     private static JDBCDataSource jdbcDataSource;
