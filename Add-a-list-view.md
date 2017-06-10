@@ -74,9 +74,6 @@ By default the search starts as soon as the list view is opened. You can change 
 > crear método y ejemplo
 
 
-## Add parameters to our search
-
-
 
 ## SQL list view
 
