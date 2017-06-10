@@ -19,7 +19,6 @@
     * [Internationalization](Internationalization)
     * [Taking advantage of inheritance](Taking-advantage-of-inheritance) 
     * [Important decision: client side or server side app](Important-decision%3A-client-side-or-server-side-app)
-    * [Port development](Port-development)
     * [Available components](Available-components)
         * [App components](App-components)
         * [Views](Views)
@@ -28,3 +27,5 @@
             * [Fields](Fields)
             * [Grids](Grids)
             * [Data](Data)
+    * [Port development](Port-development)
+    * [Aknowledgements](Aknowledgements)
