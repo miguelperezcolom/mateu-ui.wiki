@@ -17,7 +17,7 @@ Inicio | Fin | Tarea
 
 ## 1 completar manual y añadir páginas que faltan
 
-> 1 semana
+> 1 semana. Del 12 jun al 18 jun
 
 - [ ] L-12 completar y añadir las páginas que faltan en el manual de usuario
 - [ ] M-13 completar funcionalidades
@@ -31,7 +31,7 @@ Inicio | Fin | Tarea
 
 ## 2 crear componentes que faltan
 
-> 1 semana
+> 1 semana. Del 19 jun al 25 jun
 
 - [ ] L-19 tabla
 - [ ] M-20 hr, header, ...
@@ -40,23 +40,31 @@ Inicio | Fin | Tarea
 
 ## 3 documentar como dar estilos
 
-> 2 días
+> 2 días. Del 26 jun al 27 jun
 
-L-26 y M-26
+L-26 y M-27
 
 ## 4 port nativo con codename one
 
-> 2 semanas menos 2 días
+> 2 semanas menos 2 días. Del 28 jun al 9 jul
 
 ## 5 port kotlinjs + html5
 
-> 2 semanas
+> 2 semanas. Del 10 jul al 23 jul
 
 ## 6 port kotlinjs + react
 
-> 2 semanas
+> 2 semanas. Del 24 jul al 6 ago
 
 ## 7 port kotlinjs + polymer
 
-> 2 semanas
+> 2 semanas. Del 7 ago al 20 ago
+
+## MDD
+
+> 3 semanas. Del 21 ago al 10 sept
+
+## APP
+
+> 1 semana. Del 11 sept al 17 sept
 
