@@ -25,3 +25,12 @@ Inicio | Fin | Tarea
   - explicar
   - pantallazos
 - [ ] J-15 documentar como desarrollar un port
+
+## 2
+crear componentes
+
+- [ ] L-19 tabla
+- [ ] M-20 hr, header, ...
+- [ ] X-21 grid
+- [ ] J-22 + V-23 semantic-ui
+
