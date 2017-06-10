@@ -1,18 +1,16 @@
-junio
-12 - 18 --> 1
-19 - 25 --> 2
-julio
-26 - 2 --> 3 + 4
-3 - 9 --> 4
-10 - 16 --> 5
-17- 23 --> 5
-24 - 30 --> 6
-agosto
-31 - 6 --> 6
-7 - 13 --> 7
-14 - 20 --> 7
-21 - 27 --> MDD
-septiembre
-28 - 3 --> MDD
-4 - 10 --> MDD
-11 - 17 --> APP
+Inicio | Fin | Tarea
+------ | --- | -----
+12 jun | 18 jun | 1
+19 jun | 25 jun | 2
+26 jun | 2 jul | 3 + 4
+3 jul | 9 jul | 4
+10 jul | 16 jul | 5
+17 jul | 23 jul | 5
+24 jul | 30 jul | 6
+31 jul | 6 ago | 6
+7 ago | 13 ago | 7
+14 ago | 20 ago | 7
+21 ago | 27 ago | MDD
+28 ago | 3 sept | MDD
+4 sept | 10 sept | MDD
+11 sept | 17 sept | APP
