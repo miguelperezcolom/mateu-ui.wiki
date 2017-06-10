@@ -14,3 +14,14 @@ Inicio | Fin | Tarea
 28 ago | 3 sept | MDD
 4 sept | 10 sept | MDD
 11 sept | 17 sept | APP
+
+## 1
+- [ ] L-12 completar y añadir las páginas que faltan en el manual de usuario
+- [ ] M-13 completar funcionalidades
+  - [ ] google sign-on
+  - [ ] data serialization
+  - [ ] app searcher
+- [ ] X-14 documentar componentes
+  - explicar
+  - pantallazos
+- [ ] J-15 documentar como desarrollar un port
