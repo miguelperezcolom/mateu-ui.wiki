@@ -1,5 +1,6 @@
 * User manual
     * [Overview](Overview)
+    * [Required knowledge](Required-knowledge)
     * [Our first app](Our-first-app)
         * [Add a menu option](Add-a-menu-option)
         * [Add a simple view](Add-a-simple-view)
