@@ -131,7 +131,9 @@ Then you must add a META-INF/services/io.mateu.ui.ServerSideApp file to your pro
 
 At this moment our main concern is the method getJdbcDataSource(). You must fill it in order to make the SQLListView work.
 
-You can do it any way you like (creating the datasource by yourself, by jndi, spring, CDi, ...).
+You can do it any way you like (creating the datasource by yourself, by jndi, spring, guice, CDi, ...).
+
+> considerar utilizar no de ellos por defecto
 
 Now we can create our SQLListView:
 
