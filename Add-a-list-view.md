@@ -155,17 +155,20 @@ import java.util.List;
  * Created by miguel on 10/6/17.
  */
 public class MyFirstSQLListView extends AbstractSqlListView {
-    
+
     @Override
     public String getSql() {
-        String sql = "select id,codetime,address, beat , crimedescr from crimes where id = id ";
+        String sql = "select id,codetime,address, beat , crimedescr from crimes " +
+                "where id = id ";
         if (!getData().isEmpty("fn")) {
-            sql += " and lower(address) like '%" + 
-                    getData().getString("fn").toLowerCase().replaceAll("'", "''") + "%'";
+            sql += " and lower(address) like '%" +
+                    getData().getString("fn")
+                            .toLowerCase().replaceAll("'", "''") + "%'";
         }
         if (!getData().isEmpty("ln")) {
-            sql += " and lower(crimedescr) like '%" + 
-                    getData().getString("ln").toLowerCase().replaceAll("'", "''") + "%'";
+            sql += " and lower(crimedescr) like '%" +
+                    getData().getString("ln")
+                            .toLowerCase().replaceAll("'", "''") + "%'";
         }
         sql += " order by id";
         return sql;
@@ -192,7 +195,8 @@ public class MyFirstSQLListView extends AbstractSqlListView {
                 .add(new TextField("ln", "Crime description"))
         ;
     }
-    
+
 }
+
 
 ```
