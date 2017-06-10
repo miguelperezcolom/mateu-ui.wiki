@@ -80,6 +80,50 @@ By default the search starts as soon as the list view is opened. You can change 
 
 ## SQL list view
 
+To use the SqlListView provided by mateu-ui you must first provide a ServerApp class.
+
+To do it you must first create a class that extends the BaseServerSideApp class:
+
+```java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.server.BaseServerSideApp;
+import io.mateu.ui.core.shared.FileLocator;
+import io.mateu.ui.core.shared.UserData;
+
+import javax.sql.DataSource;
+
+/**
+ * Created by miguel on 10/6/17.
+ */
+public class MyServerSideApp extends BaseServerSideApp {
+    public DataSource getJdbcDataSource() throws Throwable {
+        return null;
+    }
 
 
- 
+    @Override
+    public UserData authenticate(String login, String password) throws Exception {
+        return null;
+    }
+
+    @Override
+    public void changePassword(String login, String oldPassword, String newPassword) throws Exception {
+        
+    }
+
+    @Override
+    public void updateProfile(String login, String name, String email, FileLocator foto) throws Exception {
+
+    }
+
+    @Override
+    public void updateFoto(String login, FileLocator foto) {
+
+    }
+}
+```
+
+Then you must add a META-INF/services/io.mateu.ui.ServerSideApp file to your project pointing to your ServerApp class.
+
+    io.mateu.ui.sample.server.SampleApp 
