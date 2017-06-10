@@ -19,9 +19,9 @@ Usual app functionalities like recently opened views, last searches or forgot pa
 
 Mateu-ui positions itself on top of the lower level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
-![Mateu-ui on top of other technologies](http://yuml.me/cbfb69ac.svg)
+![Mateu-ui on top of other technologies](http://yuml.me/172645d9.svg)
 
-http://yuml.me/edit/cbfb69ac
+http://yuml.me/edit/172645d9
 
 Mateu-ui aims to protect us against all these new awesome technologies and easy and speed up our development.
 
