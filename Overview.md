@@ -33,6 +33,10 @@ Presently you will develop in desktop with the javafx port and deploy to web usi
 
 http://yuml.me/edit/66de0afc
 
+## java, kotlin and scala
+
+All of the ports consume the compiled bytecode so you can write your code in your preferred language: java, kotlin or scala.
+
 ## Features and goals
 
 Here some features:
