@@ -133,7 +133,7 @@ At this moment our main concern is the method getJdbcDataSource(). You must fill
 
 You can do it any way you like (creating the datasource by yourself, by jndi, spring, guice, CDi, ...).
 
-> considerar utilizar no de ellos por defecto
+> considerar utilizar uno de ellos por defecto
 
 Now we can create our SQLListView:
 
