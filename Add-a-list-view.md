@@ -135,6 +135,25 @@ You can do it any way you like (creating the datasource by yourself, by jndi, sp
 Example:
 
 ```java
+...
+import org.hsqldb.jdbc.JDBCDataSource;
+...
+
+    private static JDBCDataSource jdbcDataSource;
+
+    public DataSource getJdbcDataSource() throws Throwable {
+        if (jdbcDataSource == null) {
+            System.out.println("Creating datasource");
+            jdbcDataSource = new JDBCDataSource();
+            jdbcDataSource.setDatabaseName("mem:.");
+            jdbcDataSource.setUser("SA");
+            jdbcDataSource.setPassword("");
+
+            System.out.println("Datasource available");
+        }
+        return jdbcDataSource;
+    }
+
 ```
 
 Now we can create our SQLListView:
