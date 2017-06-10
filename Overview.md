@@ -21,7 +21,7 @@ Mateu-ui positions itself on top of the lower level frameworks and libraries, al
 
 ![Mateu-ui on top of other technologies](http://yuml.me/cbfb69ac.svg)
 
-
+http://yuml.me/edit/cbfb69ac
 
 Mateu-ui aims to protect us against all these new awesome technologies and easy and speed up our development.
 
