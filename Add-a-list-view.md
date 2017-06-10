@@ -126,4 +126,4 @@ public class MyServerSideApp extends BaseServerSideApp {
 
 Then you must add a META-INF/services/io.mateu.ui.ServerSideApp file to your project pointing to your ServerApp class.
 
-    io.mateu.ui.sample.server.SampleApp 
+    com.sample.helloWorld.MyServerSideApp 
