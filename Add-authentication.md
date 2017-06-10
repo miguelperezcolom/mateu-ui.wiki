@@ -2,7 +2,7 @@ If we have private content inside our app we will need to add authentication beh
 
 It will happen automatically as soon as we declare some of our content as private.
 
-Anyway, we can force if y overwriting the isAuthenticationNeeded() method in our app:
+Anyway, we can force it by overwriting the isAuthenticationNeeded() method in our app:
 
 ```java
 
@@ -19,6 +19,48 @@ public class HelloWorldApp extends BaseApplication
     ...
 
 }
+
+```
+
+## Server side code for authentication
+
+We will need to tell our mateu-ui how to validate a user credentials. To do so, we must just overwrite some methods of our ServerSideApp app which we already show when creating our first sql list view:
+
+
+```java
+
+/**
+ * Created by miguel on 1/1/17.
+ */
+public class SampleApp extends BaseServerSideApp implements ServerSideApp {
+    
+    ...
+
+    @Override
+    public UserData authenticate(String login, String password) throws Exception {
+        if (login == null || "".equals(login.trim())) throw new Exception("Login can not be empty");
+        else if (password == null || "".equals(password.trim())) throw new Exception("Password can not be empty");
+        else if (!password.equalsIgnoreCase(login)) throw new Exception("Wrong password");
+        else {
+            UserData d = new UserData();
+            d.setLogin(login);
+            d.setName("Miguel Pérez");
+            d.setEmail("miguelperezcolom@gmail.com");
+            d.setPermissions(Arrays.asList(1, 2, 3));
+            d.setData(new Data());
+            return d;
+        }
+    }
+
+    @Override
+    public void changePassword(String login, String oldPassword, String newPassword) throws Exception {
+        if (!login.equals(oldPassword)) throw new Exception("Present password is wrong");
+    }
+
+    ...
+
+}
+
 
 ```
 
