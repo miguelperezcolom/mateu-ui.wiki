@@ -26,6 +26,10 @@ With mateu-ui we will develop our app in a UI technology agnostic way and, if a 
 
 Presently you will develop in desktop with the javafx port and deploy to web using the vaadin port.
 
+![Develop in desktop, deploy anywhere](http://yuml.me/66de0afc.svg)
+
+http://yuml.me/edit/66de0afc
+
 ## Features and goals
 
 Here some features:
