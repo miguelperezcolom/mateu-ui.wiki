@@ -135,6 +135,11 @@ You can do it any way you like (creating the datasource by yourself, by jndi, sp
 
 > considerar utilizar uno de ellos por defecto
 
+Example:
+
+```java
+```
+
 Now we can create our SQLListView:
 
 ```java
