@@ -21,3 +21,10 @@ Finally you will create the war and deploy it to a servlet container.
 
     mvn deploy  
 
+# Tip
+
+For debugging you app it is faster to do it by running directly the xxxx class.
+
+Also useful when you have your project splitted in several modules.
+
+> completar
