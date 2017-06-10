@@ -18,9 +18,9 @@ Inicio | Fin | Tarea
 ## 1
 - [ ] L-12 completar y añadir las páginas que faltan en el manual de usuario
 - [ ] M-13 completar funcionalidades
-  - [ ] google sign-on
-  - [ ] data serialization
-  - [ ] app searcher
+  - google sign-on
+  - data serialization
+  - app searcher
 - [ ] X-14 documentar componentes
   - explicar
   - pantallazos
