@@ -80,3 +80,14 @@ public class MyFirstView extends AbstractView {
 
 
 ```
+
+
+## Listeners
+
+> atributo <--> atributo
+
+> conversor
+
+> serialización
+
+> binding unidirecional vs bidirecional
