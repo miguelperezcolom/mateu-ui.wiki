@@ -5,6 +5,13 @@ I think the following image can give you a quick view of what matu-ui is about.
 ![big picture](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/diagrama1.png?raw=true)
 
 
+In fact, mateu-ui is part of a bigger framework (mateu-app) which includes:
+
+- mateu-ui: a framework for building UIs
+- mateu-mdd: a framework for building apps by annotating our entities
+
+
+
 ## Mateu-ui's apps
 
 An app usually has public and private content, a menu, authentication mechanism, etc.
