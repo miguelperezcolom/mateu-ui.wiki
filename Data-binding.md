@@ -99,7 +99,8 @@ This can be useful for instance to show/hide some content depending on a field's
         addPropertyListener("field1", new ChangeListener() {
             @Override
             public void changed(Object oldValue, Object newValue) {
-                MateuUI.alert("field1 changed from " + oldValue + " o " + newValue);    
+                MateuUI.alert("field1 changed from " + oldValue 
+                              + " to " + newValue);    
             }
         });
     }
