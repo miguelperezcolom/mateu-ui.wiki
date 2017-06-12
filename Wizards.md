@@ -4,5 +4,5 @@ Also imagine that some of the fields are required (or not) depending on on the v
 
 If this is the situation, perhaps you would like to use a wizard.
 
-Everyone knows what a wizard is ;)
+In fact, everyone knows what a wizard is ;)
   
