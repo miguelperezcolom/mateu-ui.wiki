@@ -19,16 +19,58 @@ This way of work is quite useful as you can easily interchange with the server a
 You can also use it to reproduce a concrete state of your app or for doing unit testing.
 
 
-## Reading field values
+## Reading and modifying field values
+
+In mateu-ui you do not use fields to read / write values from / to our fields. Instead, we use the binded properties in our view's datastore.
 
 Here follows an example
 
 ```java
-```
 
-## Modifying field values
-    
-Here follows an example
+package com.sample.helloWorld;
 
-```java
+import com.google.common.collect.Lists;
+import io.mateu.ui.core.client.app.AbstractAction;
+import io.mateu.ui.core.client.app.MateuUI;
+import io.mateu.ui.core.client.components.fields.TextField;
+import io.mateu.ui.core.client.views.AbstractView;
+
+import java.util.List;
+
+/**
+ * Created by miguel on 12/6/17.
+ */
+public class MyFirstView extends AbstractView {
+    @Override
+    public String getTitle() {
+        return "My first view";
+    }
+
+    @Override
+    public List<AbstractAction> createActions() {
+        return Lists.newArrayList(
+                new AbstractAction("Show") {
+                    @Override
+                    public void run() {
+                        MateuUI.alert(getData().get("field1"));
+                    }
+                }
+                , new AbstractAction("Set") {
+                    @Override
+                    public void run() {
+                        getData().set("field1", "Hola!");
+                    }
+                }
+        );
+    }
+
+    @Override
+    public void build() {
+        add(new TextField("field1", "Field 1"));
+        add(new TextField("field2", "Field 2"));
+        add(new TextField("field1", "Field 1 again"));
+    }
+}
+
+
 ```
