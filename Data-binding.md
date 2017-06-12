@@ -88,6 +88,8 @@ We can attach listeners to our view so we can fire some logic when a value chang
 
 This can be useful for instance to show/hide some content depending on a field's value.
 
+You will usually attach them during the build phase, as follows:
+
 ```java
 
     @Override
