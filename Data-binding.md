@@ -4,20 +4,16 @@ Instead, you access the data model which is automatically created and binded to 
 
 So, each view has its own data model and you will use it both for updating your view and for reading the values that have been entered in your fields.
 
-Please note that the data model is just a key-value map with some extras, so it can easily be serialized as json, sent to the server or whatever.
-
 This is the big picture:
 
 ![Data binding](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/databinding1.png?raw=true)
 
 
-Please note that for each view's field there will be a matching property in the view's datastore identified by the field id.
+For each view's field there will be a matching property in the view's datastore identified by the field id.
 
-  
+Please note that the data model is just a key-value map with some extras, so it can easily be serialized as json, sent to the server or whatever.
 
 This way of work is quite useful as you can easily interchange with the server all the view data, or serialize it.
-
-
 
 
 > NOTA: añadir utilidad para ver data serializado, insertar json data
