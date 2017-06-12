@@ -58,13 +58,13 @@ public class MyFirstView extends AbstractView {
                 new AbstractAction("Show") {
                     @Override
                     public void run() {
-                        MateuUI.alert(getData().get("field1"));
+                        MateuUI.alert(get("field1"));
                     }
                 }
                 , new AbstractAction("Set") {
                     @Override
                     public void run() {
-                        getData().set("field1", "Hola!");
+                        set("field1", "Hola!");
                     }
                 }
         );
