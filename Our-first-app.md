@@ -5,7 +5,7 @@ First you will have to create a new project using our maven/gradle archetype:
     mvn test -P run-locally
 
 
-This will create your project and, at the end, run the hello world app.
+This will create your project with a simple app class inside and, finally, it will run the hello world app.
 
 ![Hello world running](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox1.png?raw=true)
 
@@ -53,8 +53,4 @@ And open your browser at http://localhost:8080
 
 
 
-From this point you only have to create your own app from it.
-
-
-
-
+The rest of this manual will show us how to create our app using mateu-ui framework.
