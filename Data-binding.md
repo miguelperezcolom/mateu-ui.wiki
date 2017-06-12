@@ -27,7 +27,7 @@ You can also use it to reproduce a concrete state of your app or for doing unit 
 
 ## Reading and modifying field values
 
-In mateu-ui you do not use fields to read / write values from / to our fields. Instead, we use the binded properties in our view's datastore.
+As we have just seen, in mateu-ui you do not use fields to read / write values from / to our fields. Instead, we use the binded properties in our view's datastore.
 
 Here follows an example
 
