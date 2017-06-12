@@ -5,16 +5,11 @@ Also, their actions are shown in a footer instead of being shown on top of our v
 Here you have an example:
 
 ```java
-        MateuUI.openView(new AbstractDialog() {
+        MateuUI.openView(new BaseDialog("My first dialog") {
             @Override
             public void onOk(Data data) {
                 MateuUI.alert("Your name is " 
                         + data.get("name") + "!");
-            }
-
-            @Override
-            public String getTitle() {
-                return "My first dialog";
             }
 
             @Override
