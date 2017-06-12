@@ -4,6 +4,8 @@ Besides text fields we can add date, date and time, file upload, integer and dou
 
 At the end of this manual you'll find a complete list of supported fields and components.
 
+Here I will try to explain some of the key features of mateu-ui views.
+
 ## Fluent coding
 
 Whenever possible I have tried to allow fluent style coding, like in the example below:
@@ -21,7 +23,9 @@ By default mateu-ui will correctly distribute the view content, in a responsive 
 
 ![Default content disposition](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox6.png?raw=true)
 
- 
+Please note that mateu-ui is not a usual ui framework. Here you only need to worry about which content you want inside your view, and you can asume that mateu-ui will layout it for you.
+
+> repasar este concepto
 
 ## Semantic UI
 
