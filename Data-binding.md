@@ -84,6 +84,27 @@ public class MyFirstView extends AbstractView {
 
 ## Listeners
 
+We can attach listeners to our view so we can fire some logic when a value changes.
+
+This can be useful for instance to show/hide some content depending on a field's value.
+
+```java
+
+    @Override
+    public void build() {
+        add(new TextField("field1", "Field 1"));
+        add(new TextField("field2", "Field 2"));
+        add(new TextField("field1", "Field 1 again"));
+        
+        addPropertyListener("field1", new ChangeListener() {
+            @Override
+            public void changed(Object oldValue, Object newValue) {
+                MateuUI.alert("field1 changed from " + oldValue + " o " + newValue);    
+            }
+        });
+    }
+```
+
 > atributo <--> atributo
 
 > conversor
