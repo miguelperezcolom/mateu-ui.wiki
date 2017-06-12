@@ -1,4 +1,4 @@
-Imagine that, in order to launch a process, you need to gather quite a lot of information.
+Imagine that, in order to launch a process, you need to gather quite a lot of information from the user.
 
 Also imagine that some of the fields are required (or not) depending on on the value entered on previous fields.
 
