@@ -23,3 +23,7 @@ Here you have an example:
             }
         });
 ```
+
+And this will be the result:
+
+![Dialog example](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox8.png?raw=true)
