@@ -8,4 +8,4 @@ This means that you should always modify the UI from the UI thread.
 
 ## Push
 
-This is something that I wanted to add to mateu-ui. Anyway the result was not stable (sometimes the connection was lost and the behaviour was not correct) I decided to remove it until I find a solution. 
+This is something that I wanted to add to mateu-ui. Anyway the result was not stable when shown on web (sometimes the connection was lost and the behaviour was not correct) so I decided to remove it until I find a solution. 
