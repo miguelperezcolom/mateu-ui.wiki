@@ -49,7 +49,7 @@ public class CustomerField extends SqlAutocompleteField {
 ```
 
 
-I can even extend a whole app
+I can even extend a whole app, e.g. to add new menus and views
 
 ```java
 package com.sample.helloWorld;
