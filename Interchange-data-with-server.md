@@ -13,12 +13,17 @@ There is a chapter of this user manual dedicated to server side vs client side a
 
 For server side apps there is no need to communicate with the server, as your code is in fact already running inside the server.
 
+![server side app](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/serversideapp.png?raw=true)
+
 This means that you can access your server side resources (e.g. database, file system, ...) directly from your UI code.
 
 
 ## Client side apps
 
 In client side apps you need to create a communication layer to call server side code from you mateu-ui app.
+
+![client side app](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/clientsideapp.png?raw=true)
+
 
 You will create the communication layer by publishing web services.
 
