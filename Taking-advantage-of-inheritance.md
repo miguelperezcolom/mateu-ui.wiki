@@ -52,5 +52,33 @@ public class CustomerField extends SqlAutocompleteField {
 I can even extend a whole app
 
 ```java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.client.app.AbstractArea;
+import io.mateu.ui.core.client.app.AbstractModule;
+
+import java.util.List;
+
+/**
+ * Created by miguel on 13/6/17.
+ */
+public class PMApp extends ERPApp {
+
+    @Override
+    public String getName() {
+        return "My PMS";
+    }
+
+    @Override
+    public List<AbstractArea> getAreas() {
+        List<AbstractArea> areas = super.getAreas();
+        
+        // add a new area for my vertical solution
+        // with its own menus, etc...        
+        areas.add(new PMSArea());
+        return null;
+    }
+    
+}
 ```
   
