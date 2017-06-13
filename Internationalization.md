@@ -17,6 +17,9 @@ In general all labels, column titles, menu options and view titles will be trans
 You can translate simple texts or you can use keys
 
 
+> nuevas traducciones!
+
+
 By default mateu-ui will use the browser language but when the user authenticates the UI will switch to user's preferred language. To allow this you will need to say which is the preferred language for a user when he authenticates:
 
 ```java
