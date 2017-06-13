@@ -106,7 +106,7 @@ public class ERPApp extends AbstractApplication {
 
 ```
 
-And the you must override the signUp method in your server side app's code to do whatever you have to do (e.g. like creating a new database record, ...)
+And the you must override the signUp method in your server side app's code to do whatever you have to do (e.g. creating a new database record, ...)
 
 ```java
 package com.sample.helloWorld;
