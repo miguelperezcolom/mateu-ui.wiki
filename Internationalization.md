@@ -1,6 +1,6 @@
 If you intend to deliver your application to users from different countries perhaps you will be interested on mateu-uis's internationalization support.
 
-These are the methods that you need to override to use mateu-ui's internaionlization support:
+These are the methods that you need to override to use mateu-ui's internationlization support:
 
 ```java
 package com.sample.helloWorld;
