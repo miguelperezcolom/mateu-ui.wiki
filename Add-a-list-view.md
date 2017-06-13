@@ -69,11 +69,11 @@ Usually that data will come from a sql query, the contents of a file or a call t
 By default the search starts as soon as the list view is opened. You can change this behaviour by overriding the method isSearchOnOpen()
 
 ```java
+    @Override
+    public boolean isSearchOnOpen() {
+        return false;
+    }
 ```
-
-> crear método y ejemplo
-
-
 
 ## SQL list view
 
