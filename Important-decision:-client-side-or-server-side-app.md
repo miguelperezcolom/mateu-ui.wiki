@@ -12,7 +12,7 @@ This allows us to create **server side apps** so that we can do from inside our 
 
 So, we can query our database, create a file, or whatever we want from our ui code. We do not need to create separate layers for client side to define the user interface and server side to interact with our server resources (like database, etc).
 
-The whole app state (which views are shown, which values are held by each field, ...) is kept is using the user session in the app server. 
+The whole app state (which views are shown, which values are held by each field, ...) is kept using the user session in the app server. 
 
 On the other hand, **client side apps** do not interact with server side resources. We use mateu-ui to only define our user interface and we put our server side code in another project. To allow our client side tode to reach our server side code we create a communication layer using mateu-rpc.
 
