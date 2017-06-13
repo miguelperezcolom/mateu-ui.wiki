@@ -9,7 +9,7 @@ For client side apps all of your mateu-ui app is transpiled to javascript and ru
 
 There is a chapter of this user manual dedicated to server side vs client side apps.
 
-## Server side app
+## Server side apps
 
 For server side apps there is no need to communicate with the server, as your code is in fact already running inside the server.
 
