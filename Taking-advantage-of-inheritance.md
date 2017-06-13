@@ -11,6 +11,21 @@ When you define your app with mateu-ui you are continuously extending already cr
 For instance, I can create a component for selecting a customer by extending a SqlComboBoxField:
 
 ```java
+
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.client.components.fields.SqlComboBoxField;
+
+/**
+ * Created by miguel on 13/6/17.
+ */
+public class CustomerField extends SqlComboBoxField {
+    public CustomerField(String id, String label) {
+        super(id, label, "select id, name from customer order by name");
+    }
+
+}
+
 ```
 
 So, every time a want my user to select a customer, I only have to use my own CustomerField.
