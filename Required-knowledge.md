@@ -1,5 +1,14 @@
-Java and Maven
+In order to work with mateu-ui you should be familiar to maven and, obviously, java. 
 
-> maven para independizarnos del ide. Hacer el build en el servidor, gestión de dependencias, etc
+## Maven
 
-> java si queremos utilizar algunos ports que transpilan java a javascript. Si no, podemos utilizar culaquier otro lenguaje de la jvm (kotlin, scala, ...). jdk 1.8
+We use maven for becoming independent of the IDE. Also for building our app in a continuous integration server, to handle dependencies, etc.
+
+We also use maven's central repository to publish mateu-ui.
+
+
+## Java
+
+We can in fact use any jvm based language like kotlin, scala, ....
+
+Java version 1.8 is supported.
