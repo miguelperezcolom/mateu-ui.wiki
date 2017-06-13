@@ -56,8 +56,10 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
 
     @Override
     public void changePassword(String login, 
-                               String oldPassword, String newPassword) throws Exception {
-        if (!login.equals(oldPassword)) throw new Exception("Present password is wrong");
+                               String oldPassword, String newPassword) 
+                                                       throws Exception {
+        if (!login.equals(oldPassword)) 
+                  throw new Exception("Present password is wrong");
     }
 
     ...
