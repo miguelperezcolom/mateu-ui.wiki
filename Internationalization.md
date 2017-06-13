@@ -44,7 +44,7 @@ public class ERPApp extends AbstractApplication {
 
     @Override
     public void askForTranslation(String text, String fromLanguage, String toLanguage) {
-        // do whatever to 
+        // do whatever to solve this pending translation for next app executions
     }
 }
 ``` 
