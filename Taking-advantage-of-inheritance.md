@@ -1,0 +1,23 @@
+One of my main concerns when I started working with mateu-ui was about components.
+
+I wanted a framework which should support components, so I should be able to reuse them along my app.
+
+Also I wanted the to be extendible so I could create new components by extending already created ones.
+
+By using java to define our app all this came out of the box.
+
+When you define your app with mateu-ui you are continuously extending already created components.
+
+For instance, I can create a component for selecting a customer by extending a SqlComboBoxField:
+
+```java
+```
+
+So, every time a want my user to select a customer, I only have to use my own CustomerField.
+
+If later I think it would be better to use an autocomplete field to select a customer I only need to change my CustomerField and it will be updated wherever I use it in my whole app.
+
+```java
+```
+
+  
