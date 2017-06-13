@@ -81,7 +81,7 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
 
 You can decide wether a user can sign up (create a new account) or not.
 
-´´´java
+```java
 package com.sample.helloWorld;
 
 import io.mateu.ui.core.client.app.AbstractApplication;
@@ -104,9 +104,9 @@ public class ERPApp extends AbstractApplication {
     }
 }
 
-´´´
+```
 
-´´´java
+```java
 package com.sample.helloWorld;
 
 import io.mateu.ui.core.server.BaseServerSideApp;
@@ -125,7 +125,7 @@ public class MyServerSideApp extends BaseServerSideApp {
 
     ...
 }
-´´´
+```
 
 
 ## Google Sign-on as default authentication
