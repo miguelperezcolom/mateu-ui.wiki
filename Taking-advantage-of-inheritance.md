@@ -55,14 +55,13 @@ I can even extend a whole app
 package com.sample.helloWorld;
 
 import io.mateu.ui.core.client.app.AbstractArea;
-import io.mateu.ui.core.client.app.AbstractModule;
 
 import java.util.List;
 
 /**
  * Created by miguel on 13/6/17.
  */
-public class PMApp extends ERPApp {
+public class PMSApp extends ERPApp {
 
     @Override
     public String getName() {
