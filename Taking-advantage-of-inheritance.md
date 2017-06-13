@@ -33,6 +33,19 @@ So, every time a want my user to select a customer, I only have to use my own Cu
 If later I think it would be better to use an autocomplete field to select a customer I only need to change my CustomerField and it will be updated wherever I use it in my whole app.
 
 ```java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.client.components.fields.SqlAutocompleteField;
+
+/**
+ * Created by miguel on 13/6/17.
+ */
+public class CustomerField extends SqlAutocompleteField {
+    public CustomerField(String id, String label) {
+        super(id, label, "select id, name from customer order by name");
+    }
+
+}
 ```
 
 
