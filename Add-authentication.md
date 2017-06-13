@@ -47,7 +47,6 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
             d.setName("Miguel Pérez");
             d.setEmail("miguelperezcolom@gmail.com");
             d.setPermissions(Arrays.asList(1, 2, 3));
-            d.setData(new Data());
             return d;
         }
     }
