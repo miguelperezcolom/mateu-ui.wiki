@@ -38,9 +38,12 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
 
     @Override
     public UserData authenticate(String login, String password) throws Exception {
-        if (login == null || "".equals(login.trim())) throw new Exception("Login can not be empty");
-        else if (password == null || "".equals(password.trim())) throw new Exception("Password can not be empty");
-        else if (!password.equalsIgnoreCase(login)) throw new Exception("Wrong password");
+        if (login == null || "".equals(login.trim())) 
+                     throw new Exception("Login can not be empty");
+        else if (password == null || "".equals(password.trim())) 
+                     throw new Exception("Password can not be empty");
+        else if (!password.equalsIgnoreCase(login)) 
+                     throw new Exception("Wrong password");
         else {
             UserData d = new UserData();
             d.setLogin(login);
@@ -52,7 +55,8 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
     }
 
     @Override
-    public void changePassword(String login, String oldPassword, String newPassword) throws Exception {
+    public void changePassword(String login, 
+                               String oldPassword, String newPassword) throws Exception {
         if (!login.equals(oldPassword)) throw new Exception("Present password is wrong");
     }
 
