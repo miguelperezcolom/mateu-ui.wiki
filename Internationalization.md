@@ -17,6 +17,8 @@ import java.util.Map;
  */
 public class ERPApp extends AbstractApplication {
 
+    ...
+
     // load on app startup
     private static Map<String, Map<String, String>> translations = null;
 
