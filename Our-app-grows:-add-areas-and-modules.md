@@ -15,3 +15,5 @@ An area can have a list of modules and each module provides a list of menu optio
 ![areas and modules](http://yuml.me/2a773e1f.svg)
 
 http://yuml.me/edit/2a773e1f
+
+Obviously areas and modules can reside in different projects, artifacts or whatever. Remember we are in java ;)
