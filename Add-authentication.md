@@ -79,7 +79,7 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
 
 ## Sign up
 
-You can decide wether a user can sign up (create a new account) or not.
+You can decide wether a user can sign up (create a new account) or not in your app class.
 
 ```java
 package com.sample.helloWorld;
@@ -105,6 +105,8 @@ public class ERPApp extends AbstractApplication {
 }
 
 ```
+
+And the you must override the signUp method in your server side app's code to do whatever you have to do (e.g. like creating a new database record, ...)
 
 ```java
 package com.sample.helloWorld;
