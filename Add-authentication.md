@@ -62,6 +62,14 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
                   throw new Exception("Present password is wrong");
     }
 
+    public UserData signUp(String login, String name, String email, String password) throws Throwable {
+        throw new Exception("Not supported");
+    }
+
+    public String recoverPassword(String loginOrPassword) throws Throwable {
+        return "We have sent you an email with your password. Please check";
+    }
+
     ...
 
 }
@@ -72,6 +80,52 @@ public class SampleApp extends BaseServerSideApp implements ServerSideApp {
 ## Sign up
 
 You can decide wether a user can sign up (create a new account) or not.
+
+´´´java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.client.app.AbstractApplication;
+import io.mateu.ui.core.client.app.AbstractArea;
+
+import java.util.Arrays;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Created by miguel on 13/6/17.
+ */
+public class ERPApp extends AbstractApplication {
+
+    ...
+
+    @Override
+    public boolean isSignUpSupported() {
+        return true;
+    }
+}
+
+´´´
+
+´´´java
+package com.sample.helloWorld;
+
+import io.mateu.ui.core.server.BaseServerSideApp;
+import io.mateu.ui.core.shared.UserData;
+
+
+/**
+ * Created by miguel on 10/6/17.
+ */
+public class MyServerSideApp extends BaseServerSideApp {
+    ...
+
+    public UserData signUp(String login, String name, String email, String password) throws Throwable {
+        throw new Exception("Not supported");
+    }
+
+    ...
+}
+´´´
 
 
 ## Google Sign-on as default authentication
