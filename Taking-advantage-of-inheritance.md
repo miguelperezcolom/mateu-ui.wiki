@@ -2,7 +2,7 @@ One of my main concerns when I started working with mateu-ui was about component
 
 I wanted a framework which should support components, so I should be able to reuse them along my app.
 
-Also I wanted the to be extendible so I could create new components by extending already created ones.
+Also I wanted them to be extensible so I could create new components by extending already created ones.
 
 By using java to define our app all this came out of the box.
 
