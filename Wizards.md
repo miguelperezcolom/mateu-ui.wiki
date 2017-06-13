@@ -32,3 +32,7 @@ Here you have an example of wizard using mateu-ui:
         );
 
 ```
+
+And here you have how it looks like:
+
+> añadir pantallazo
