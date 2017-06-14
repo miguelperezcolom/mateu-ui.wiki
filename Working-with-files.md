@@ -40,3 +40,22 @@ When read in the server, the FileLocator object allows to retrieve the actual fi
   
 
 ## Deliver files
+
+In order to deliver files to your users you only have to put them in a publicly available directory and, from the client side, open the matching URL.
+
+Then just call MateuUI's open method as shown below:
+
+```java
+
+    , new AbstractAction("Open url") {
+        @Override
+        public void run() {
+            try {
+                MateuUI.open(new URL("http://www.google.es"));
+            } catch (MalformedURLException e) {
+                e.printStackTrace();
+            }
+        }
+    }
+
+```
