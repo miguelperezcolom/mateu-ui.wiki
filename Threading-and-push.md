@@ -4,9 +4,12 @@ This is a typical chapter of any UI framework.
 
 Mateu-ui sometimes relies jafax or on javascript, so the same restrictions regarding multithreading that apply to both javafx and javascript apply to mateu-ui.
 
-This means that you can use threads, but you will not be able to update the UI from there.
+E.g. this is why we work asnynchrounously when calling the server.
+
+This also means that you can use threads, but you will not be able to update the UI from there.
 
 This is specially so when using the Vaadin port, as UI is only updated with the response of the events sent to the server. When using the Vaadin port there is no UI thread, so once a call to the server side is over there is no way to update the UI.
+ 
 
 ## Push
 
