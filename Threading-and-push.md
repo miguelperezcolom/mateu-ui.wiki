@@ -1,5 +1,9 @@
 This is a typical chapter of any UI framework.
 
+In mateu-ui they are not supported.
+
+Here comes the explanation.
+
 ## Threading
 
 Mateu-ui sometimes relies jafax or on javascript, so the same restrictions regarding multithreading that apply to both javafx and javascript apply to mateu-ui.
