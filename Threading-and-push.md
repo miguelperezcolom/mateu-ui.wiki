@@ -23,4 +23,8 @@ Actually, I have never missed it in my mateu-ui projects.
 
 ## Push
 
-This is something that I wanted to add to mateu-ui. Anyway the result was not stable when shown on web (sometimes the connection was lost and the behaviour was not correct) so I decided to remove it until I find a solution. 
+This is something that I was very interested to add to mateu-ui. 
+
+I usually use push notifications to tell the user how a long process is running, so that he can see that something is actually going on instead of a boring "please wait..." message. 
+
+Anyway the result was not stable when shown on web (sometimes the connection was lost and the behaviour was not correct) so I decided to remove it until I find a solution. 
