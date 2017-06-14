@@ -11,7 +11,7 @@ Here you have a sequence diagram showing how MVC works on mateu-ui:
 
 ![mvc sequence diagram](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/mvc_sequence_diagram.png?raw=true)
 
-So, when you call MateuUI.open(view) the port will call the method onOpen(UserData) to know which view must actually be opened.
+So, when you call MateuUI.open(view) the port will call the view's method onOpen(UserData) to know which view must actually be opened.
 
 This is the default implementation of the onOpen() method, which you should override if you want to use the mateu-ui's MVC pattern:
 
