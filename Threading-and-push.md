@@ -2,7 +2,7 @@ This is a typical chapter of any UI framework.
 
 In mateu-ui they are not supported.
 
-Here comes the explanation.
+Here comes the explanation...
 
 ## Threading
 
