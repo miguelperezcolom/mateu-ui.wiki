@@ -8,7 +8,11 @@ E.g. this is why we work asnynchrounously when calling the server.
 
 This also means that you can use threads, but you will not be able to update the UI from there.
 
-This is specially so when using the Vaadin port, as UI is only updated with the response of the events sent to the server. When using the Vaadin port there is no UI thread, so once a call to the server side is over there is no way to update the UI.
+This is so beacause of the Vaadin port, as UI is only updated with the response of the events sent to the server. When using the Vaadin port there is no UI thread, so once a call to the server side is over there is no way to update the UI.
+ 
+As we can not warranty that we have a UI thread for every port it's better to leave this feature out.
+
+Actually, I have never missed it in my mateu-ui projects.
  
 
 ## Push
