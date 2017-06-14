@@ -4,3 +4,5 @@ Routing is automatically controlled by mateu-ui.
 
 You just have to copy / paste the url for any view.
 
+This also enables going back and forward buttons in your browser.
+
