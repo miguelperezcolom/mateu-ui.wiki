@@ -1,11 +1,11 @@
 Model View Controller (MVC) means that when you ask to open a view the controller checks the model and, according to model's response, one view or another is actually shown.
 
-![mvc sequence diagram](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/mvc_sequence_diagram.png?raw=true)
-
-
 I have added some MVC pattern support mainly because of private content.
 
 One clear example of MVC is when you ask for private content: if you are already authenticated you will see the private content but, if you are not authenticated, a login view will be shown.
+
+![mvc sequence diagram](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/mvc_sequence_diagram.png?raw=true)
+
 
 I must say that I have never used MVC patterns when creating my apps with mateu-ui as private menu options are not visible unless you are already athenticated but there is one case when it's desirable.
 
