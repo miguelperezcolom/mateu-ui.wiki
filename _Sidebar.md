@@ -36,4 +36,5 @@
     * [Deploy to native app](Deploy-to-native-app)
     * [Port development](Port-development)
     * [.Net version](.Net-version)
+    * [Plan for next versions](Plan-for-next-versions)
     * [Aknowledgements](Aknowledgements)
