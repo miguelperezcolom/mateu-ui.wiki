@@ -4,14 +4,14 @@ With mateu-ui you can let the user upload files and you can deliver to the user 
 
 For letting the user upload files you just have to use a FileField in your view:
 
-´´´java
+```java
     @Override
     public void build() {
 
         add(new FileField("file", "Excel file"));
 
     }
-´´´ 
+``` 
 
 When run the user will see the following:
 
@@ -25,7 +25,7 @@ Also, a new object of class FileLocator will be set in the view's datastore prop
 ![filelocator](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox10.png?raw=true)
 
 
-When read in the server, the FileLocator object allows to retrieve the actual file by using the method getTmpPath:
+When read in the server, the FileLocator object allows to retrieve the actual file by using the getTmpPath method as shown below:
 
 ```java
     @Override
