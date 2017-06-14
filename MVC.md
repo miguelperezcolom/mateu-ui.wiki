@@ -1,8 +1,8 @@
 Model View Controller (MVC) means that when you ask to open a view the controller checks the model and, according to model's response, one view or another is actually shown.
 
-![mvc basic schema](http://yuml.me/55dcea4c.svg)
+![mvc basic schema](http://yuml.me/fa5a4fdd.svg)
 
-http://yuml.me/edit/55dcea4c
+http://yuml.me/edit/fa5a4fdd
 
 I have added some MVC pattern support mainly because of private content.
 
