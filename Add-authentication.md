@@ -1,6 +1,6 @@
 If we have private content inside our app we will need to add authentication behaviour.
 
-It will happen automatically as soon as we declare some of our content as private.
+It will happen automatically as soon as we declare some of our content (area or module) as private.
 
 Anyway, we can force it by overwriting the isAuthenticationNeeded() method in our app:
 
@@ -21,6 +21,13 @@ public class HelloWorldApp extends BaseApplication
 }
 
 ```
+
+We can also mark a view as private by using the @PrivateContent annotation.
+
+```java
+```
+
+> completar con un ejemplo
 
 ## Server side code for authentication
 
