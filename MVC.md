@@ -8,5 +8,23 @@ I must say that I have never used MVC patterns when creating my apps with mateu-
 
 This case is when you copy / paste the url of a private view. Here MVC applies and it's desirable to be sure that no one can see that content unless he is authenticated.
 
+So, when you call MateuUI.open(view) the port will call the method onOpen(UserData) to know which view must actually be opened.
+
+This is the default implementation of the onOpen() method:
+
+```java
+public abstract class AbstractView {
+
+    ...
+
+    public AbstractView onOpen(UserData user) {
+        return this;
+    }
+
+    ...
+
+}
+```
+
 
    
