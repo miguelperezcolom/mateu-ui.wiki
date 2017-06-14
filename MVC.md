@@ -8,7 +8,7 @@ One clear example of MVC is when you ask for private content: if you are already
 
 So, when you call MateuUI.open(view) the port will call the method onOpen(UserData) to know which view must actually be opened.
 
-This is the default implementation of the onOpen() method, which you should override if you want to use the MVC pattern:
+This is the default implementation of the onOpen() method, which you should override if you want to use the mateu-ui's MVC pattern:
 
 ```java
 public abstract class AbstractView {
