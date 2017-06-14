@@ -67,3 +67,4 @@ io.matey.arhetypes | simple client side | 0.1 | use this when you want to create
 io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
 io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
  
+Use the one that better fits your needs.
