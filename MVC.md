@@ -29,6 +29,8 @@ public abstract class AbstractView {
 }
 ```
 
+> añadir ejemplo de AbstractAuthenticatedView
+
 I must say that I have never used MVC patterns when creating my apps with mateu-ui as private menu options are not visible unless you are already athenticated but there is one case when it's desirable.
 
 This case is when you copy / paste the url of a private view. Here MVC applies and it's desirable to be sure that no one can see that content unless he is authenticated.
