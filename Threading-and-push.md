@@ -8,7 +8,9 @@ E.g. this is why we work asnynchrounously when calling the server.
 
 This also means that you can use threads, but you will not be able to update the UI from there.
 
-This is so beacause of the Vaadin port, as UI is only updated with the response of the events sent to the server. When using the Vaadin port there is no UI thread, so once a call to the server side is over there is no way to update the UI. the only way to achieve this was by using push but, as you will see below, I had to discard push as it was not stable enough.
+This is so beacause of the Vaadin port, as UI is only updated with the response of the events sent to the server. When using the Vaadin port there is no UI thread, so once a call to the server side is over there is no way to update the UI. 
+
+The only way to achieve this was by using push but, as you will see below, I had to discard push as it was not stable enough.
  
 As we can not warranty that we have a UI thread for every port it's better to leave this feature out.
 
