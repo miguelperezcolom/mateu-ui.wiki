@@ -20,6 +20,23 @@ When run the user will see the following:
 
 When the user uploads a file it will be uploaded to the server and kept in a temporary directory so you can read it.
 
+Also, a new object of class FileLocator will be set in the view's datastore property matching the field id:
+
+![filelocator](https://github.com/miguelperezcolom/mateu-ui/blob/master/doc/images/pantallazox10.png?raw=true)
+
+
+When read in the server, the FileLocator object allows to retrieve the actual file by using the method getTmpPath:
+
+```java
+    @Override
+    public void updateFoto(String login, FileLocator foto) {
+        
+        File f = new File(foto.getTmpPath());
+        
+        // do whatever you have to do with the uploaded file
+
+    }
+```
   
 
 ## Deliver files
