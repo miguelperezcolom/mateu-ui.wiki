@@ -54,3 +54,16 @@ And open your browser at http://localhost:8080
 
 
 The rest of this manual will show us how to create our app using mateu-ui framework.
+
+
+## Available archetypes
+
+There are several archetypes available.
+
+Group id | Archetype Id | Version | Description
+-------- | ------------ | ------- | -----------
+io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
+io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
+io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
+io.matey.arhetypes | simple client side | 0.1 | use this when you want to create the simplest mateu-ui app, wit no server side code
+ 
