@@ -30,9 +30,9 @@ In addition usual app functionalities like "recently opened views", "last search
 
 Mateu-ui is positioned on top of low level frameworks and libraries, allowing us to write our apps without dealing with the particularities of each UI technology.
 
-![Mateu-ui on top of other technologies](http://yuml.me/172645d9.svg)
+![Mateu-ui on top of other technologies](http://yuml.me/ce313b38.svg)
 
-http://yuml.me/edit/172645d9
+http://yuml.me/edit/ce313b38
 
 Mateu-ui aims to protect us against all these new awesome technologies both making easier and speeding up our development.
 
